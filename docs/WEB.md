@@ -33,6 +33,8 @@ Developer: Behzad Erfanian.
 
 The sample files, DLL, installer and logo are distributed in the developer ZIP under [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases), subject to authorization. Paths in this guide are relative to the extracted ZIP; some document names in the ZIP retain their PARTNER- prefix.
 
+See [actual Runtime settings and web UI screenshots](VISUAL-GUIDE.md#local-web-interface).
+
 ## Support / خدمات و پشتیبانی
 
 Tozin Sadr Engineering — شرکت مهندسی توزین صدر

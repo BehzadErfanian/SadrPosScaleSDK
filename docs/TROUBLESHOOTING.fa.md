@@ -23,6 +23,12 @@
 | رابط وب داخلی کار نمی‌کند | پورت واقعی، سرویس و کلید مجاز. |
 | رابط داخلی درست است ولی سایت خیر | Origin دقیق HTTPS، CORS، مجوز شبکه محلی مرورگر و اینکه مرورگر روی PC ترازوست. |
 
+### بررسی وضعیت Windows Service
+
+![سرویس SadrPosScaleRuntime با Startup type = Automatic و Service status = Running.](images/v0.1.5/08-windows-service.png)
+
+*سرویس SadrPosScaleRuntime با Startup type = Automatic و Service status = Running.*
+
 ## خطاهای رایج SDK
 
 | Code | اقدام |

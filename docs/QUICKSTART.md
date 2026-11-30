@@ -2,6 +2,8 @@
 
 Tozin Sadr Engineering. Evaluation only, not a production release. The supplied Developer MSI is unsigned. Obtain company approval and accept the separately agreed evaluation terms before installation. Use an isolated test PC and scale. Do not redistribute this package.
 
+See the [illustrated installation and integration walkthrough](VISUAL-GUIDE.md) for actual screenshots.
+
 ## 1. Install
 On a supported Windows x64 PC, close any previous SADR UI, check normal weighing and back up settings. Manager and Developer editions cannot coexist. Install the Developer MSI in installer/. Windows Service and Floating Display are included. Select the actual COM port using the application settings, confirm the display and test normal weighing. SDK users do not open COM directly. The installed Runtime uses .NET 10 independently of the consuming application.
 

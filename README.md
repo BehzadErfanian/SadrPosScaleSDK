@@ -4,6 +4,12 @@
 
 SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افزارهای ویندوزی و تحت وب به ترازوی متصل به کامپیوتر، بدون نیاز به پیاده‌سازی پروتکل سریال.
 
+![نمایشگر وزن؛ 0.505 kg، وضعیت متصل و پایدار و سه فرمان روزمره.](docs/images/v0.1.5/07-floating-display.png)
+
+*نمایشگر وزن؛ 0.505 kg، وضعیت متصل و پایدار و سه فرمان روزمره.*
+
+[Visual walkthrough (English)](docs/VISUAL-GUIDE.md) · راهنماهای فارسی تصویری در بخش «از کجا شروع کنم؟» در دسترس‌اند.
+
 ## دریافت نسخه توسعه‌دهندگان 0.1.5
 
 [**دانلود بسته کامل SDK و Developer Installer**](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.1.5-preview/SADR-POS-Scale-SDK-0.1.5-Partner-Preview.zip) · [صفحه انتشار و SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview)

@@ -22,6 +22,24 @@
 6. Instance را انتخاب کنید (مثلاً posScaleComponent1). Properties با F4. MonitorInterval پیش‌فرض 150 ms است و 100 تا 1000 را می‌پذیرد.
 7. آیکون صاعقه (Events) را بزنید؛ روی ReadingReceived دوبار کلیک کنید. برای Shown و FormClosed نیز خود فرم را انتخاب کرده و رویداد بسازید.
 
+### تصاویر واقعی Visual Studio
+
+![گروه SADR Pos Scale در Toolbox و PosScaleComponent.](images/v0.1.5/11-vs-toolbox.png)
+
+*گروه SADR Pos Scale در Toolbox و PosScaleComponent.*
+
+![کامپوننت غیرتصویری پس از Drag & Drop در Component Tray.](images/v0.1.5/12-vs-component-tray.png)
+
+*کامپوننت غیرتصویری پس از Drag & Drop در Component Tray.*
+
+![Properties کامپوننت؛ MonitorInterval با مقدار پیش‌فرض 150 میلی‌ثانیه.](images/v0.1.5/13-vs-properties.png)
+
+*Properties کامپوننت؛ MonitorInterval با مقدار پیش‌فرض 150 میلی‌ثانیه.*
+
+![شش رویداد کامپوننت و اتصال ReadingReceived به Event Handler.](images/v0.1.5/14-vs-events.png)
+
+*شش رویداد کامپوننت و اتصال ReadingReceived به Event Handler.*
+
 ## ۲. نخستین نمایش وزن (C# 4 به بالا)
 
 در بالای فایل فرم:
