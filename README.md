@@ -1,47 +1,57 @@
 # SADR POS Scale SDK
 
-**Tozin Sadr Engineering | شرکت مهندسی توزین صدر**
+**شرکت مهندسی توزین صدر | Tozin Sadr Engineering**
 
-SDK ترازوهای فروشگاهی صدر برای یکپارچه‌سازی نرم‌افزارهای ویندوزی و تحت وب با ترازوی متصل به کامپیوتر.
+SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افزارهای ویندوزی و تحت وب به ترازوی متصل به کامپیوتر، بدون نیاز به پیاده‌سازی پروتکل سریال.
 
-## دریافت بسته توسعه / Download
+## دریافت نسخه توسعه‌دهندگان 0.1.5
 
-[GitHub Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases)
+[**دانلود بسته کامل SDK و Developer Installer**](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.1.5-preview/SADR-POS-Scale-SDK-0.1.5-Partner-Preview.zip) · [صفحه انتشار و SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview)
 
-Developer Preview 0.1.5 — نسخه آزمایشی توسعه‌دهندگان. پس از بارگذاری فایل انتشار، بسته ZIP شامل Developer Installer، DLL، NuGet، پروژه کامل WinForms، نمونه HTML/JavaScript، لوگو و راهنماها در بخش Releases در دسترس خواهد بود. برای دریافت و استفاده آزمایشی با خدمات صدر هماهنگ کنید. نصاب فاقد امضای دیجیتال است و برای استقرار عملیاتی تأیید نشده است.
+این نسخه Developer Preview برای ارزیابی و یکپارچه‌سازی مجاز است. نصب‌کننده فاقد امضای دیجیتال است؛ روی سیستم آزمایشگاهی استفاده کنید. شرایط ارزیابی و تأیید شرکت قبل از استفاده لازم است؛ انتشار عملیاتی و مجوز تجاری نهایی جداگانه تعیین می‌شوند.
 
-## امکانات
+## از کجا شروع کنم؟
 
-| قابلیت | توضیح |
+| نیاز شما | راهنما |
 |---|---|
-| C# | DLL با هدف Full .NET Framework 4.0 و بسته NuGet با هدف .NET 5+ Windows |
-| Visual Studio | PosScaleComponent، Toolbox، Properties، Events |
-| Weight | وزن بر حسب kg، وضعیت اتصال، اعتبار زمانی و پایداری |
-| Commands | Zero, Tare, Clear Tare, Manual Tare |
-| Web | HTTP API محلی و JavaScript |
-| Runtime | سرویس Windows مستقل از برنامه فروشگاهی |
+| اولین نصب، تنظیم پورت، تست ترازو | [نصب و راه‌اندازی](docs/INSTALL.fa.md) |
+| WinForms و کامپوننت Visual Studio | [راهنمای گام‌به‌گام C#](docs/CSHARP.fa.md) |
+| WPF، Console یا استفاده بدون کامپوننت | [مرجع SDK و مثال مستقیم](docs/SDK-REFERENCE.md) |
+| نرم‌افزار تحت وب، JavaScript | [راهنمای وب فارسی](docs/WEB.fa.md) |
+| فراخوانی REST API | [HTTP API v1](docs/HTTP-API.md) |
+| اشکال در نصب یا دریافت وزن | [عیب‌یابی و چک‌لیست پذیرش](docs/TROUBLESHOOTING.fa.md) |
+| مرور سریع فارسی / English | [فارسی](docs/QUICKSTART.fa.md) / [English](docs/QUICKSTART.md) |
+| لوگو و شرایط ارزیابی | [Brand guidelines](docs/BRAND-GUIDELINES.md) / [Evaluation terms](docs/EVALUATION.md) |
 
-ساخت هر دو Target و عملکرد نمونه‌های Framework و .NET 10 روی ترازوی واقعی تأیید شده است. همه نسخه‌های میانی و IDEهای قدیمی جداگانه تأیید نشده‌اند. SDK مستقیماً COM را باز نمی‌کند.
+## معماری
 
-## مستندات / Documentation
+```mermaid
+flowchart LR
+    A[WinForms / WPF / Console] -->|SDK / local IPC| R[Windows Runtime]
+    B[Browser on scale PC] -->|Local HTTP API| R
+    D[Floating Display] --> R
+    R <-->|COM| S[SADR scale]
+```
 
-- [راهنمای شروع سریع فارسی](docs/QUICKSTART.fa.md)
-- [English quick start](docs/QUICKSTART.md)
-- [Web integration](docs/WEB.md)
-- [HTTP API v1](docs/HTTP-API.md)
-- [Brand guidelines / راهنمای برند](docs/BRAND-GUIDELINES.md)
-- [Evaluation terms / شرایط پیشنهادی ارزیابی](docs/EVALUATION.md)
+فقط Runtime مالک پورت COM است. چند کلاینت می‌توانند وزن را بخوانند؛ فرمان‌های تغییردهنده را به صورت ترتیبی و فقط پس از اقدام کاربر اجرا کنید.
 
-## شرایط استفاده
+## سازگاری
 
-این نسخه برای ارزیابی فنی است. دریافت یا مشاهده فایل‌ها به‌تنهایی مجوز استفاده یا توزیع ایجاد نمی‌کند. برای استفاده، تأیید شرکت و پذیرش کتبی شرایط ارزیابی لازم است. نمایش نام و لوگوی صدر و رعایت دستورالعمل‌های فنی الزامی است. مجوز نهایی تجاری و انتشار عملیاتی جداگانه اعلام خواهد شد.
+- Windows x64، نصاب Runtime مستقل مبتنی بر .NET 10.
+- Full .NET Framework 4.x: DLL هدف net40؛ برای پروژه‌های جدید Framework از 4.8/4.8.1 پشتیبانی‌شده استفاده کنید.
+- .NET 5+ Windows: بسته NuGet چندهدفه با دارایی net5.0-windows؛ .NET 10 در تست عملی استفاده شده است. نسخه‌های قدیمی خارج از پشتیبانی مایکروسافت برای استقرار جدید توصیه نمی‌شوند.
+- نمونه WinForms با هر شش رویداد، JavaScript و HTTP API. همه نسخه‌های میانی، IDEها و مرورگرها جداگانه تأیید نشده‌اند.
+- وزن kg، Zero، Tare، Clear Tare، Manual Tare (1–9990 g). کالیبراسیون و تغییر وزن خارج از API عمومی هستند.
 
-## پشتیبانی / Support
+## پیش از ثبت فروش
 
-شرکت مهندسی توزین صدر — Tozin Sadr Engineering
+وزن معتبر، تازه و در صورت نیاز پایدار را بلافاصله پیش از ثبت مجدداً دریافت کنید. مقدار null یا وزن منقضی را صفر فرض نکنید. Stability تخمین نرم‌افزاری است. فرمان با نتیجه نامشخص را خودکار تکرار نکنید. API محلی را روی اینترنت منتشر نکنید.
 
-تلفن خدمات: **021-91090644**
+## English
 
-وب‌سایت: [sadrgroup.ir](https://sadrgroup.ir)
+Download the ZIP from [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview). Start with the [English quickstart](docs/QUICKSTART.md), [SDK reference](docs/SDK-REFERENCE.md), [Web guide](docs/WEB.md) and [HTTP API](docs/HTTP-API.md). The ZIP includes the installer, DLL/XML, NuGet, complete sample projects and brand assets. The preview is for authorized evaluation, not production deployment.
 
 © 2026 Tozin Sadr Engineering. All rights reserved except as expressly authorized.
+
+---
+شرکت مهندسی توزین صدر | Tozin Sadr Engineering — خدمات: 021-91090644 — [sadrgroup.ir](https://sadrgroup.ir)
