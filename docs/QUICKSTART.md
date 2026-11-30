@@ -1,0 +1,44 @@
+# SADR POS Scale — Partner developer preview 0.1.5
+
+Tozin Sadr Engineering. Evaluation only, not a production release. The supplied Developer MSI is unsigned. Obtain company approval and accept the separately agreed evaluation terms before installation. Use an isolated test PC and scale. Do not redistribute this package.
+
+## 1. Install
+On a supported Windows x64 PC, close any previous SADR UI, check normal weighing and back up settings. Manager and Developer editions cannot coexist. Install the Developer MSI in installer/. Windows Service and Floating Display are included. Select the actual COM port using the application settings, confirm the display and test normal weighing. SDK users do not open COM directly. The installed Runtime uses .NET 10 independently of the consuming application.
+
+## 2. C# integration
+For full .NET Framework 4.x use dll/net40/Sadr.PosScale.Sdk.Compatibility.dll and its XML file. In a WinForms project add a reference, then Toolbox > Add Tab > Choose Items > .NET Framework Components > Browse to the DLL, select PosScaleComponent and drag it onto the form. Open Properties > Events. Wire ReadingReceived, start in Shown and stop in FormClosed. The component is nonvisual. Six events: ReadingReceived, WeightSampleReceived, WeightChanged, ConnectionChanged, StabilityChanged, CommunicationError.
+
+```csharp
+private void Form1_Shown(object sender, EventArgs e)
+{
+    posScaleComponent1.StartMonitoring();
+}
+private void posScaleComponent1_ReadingReceived(
+    object sender, Sadr.PosScale.Sdk.Compatibility.ScaleReading e)
+{
+    Text = e.IsFresh ? e.Kilograms.Value.ToString("0.000") + " kg" : "Weight unavailable";
+}
+private void Form1_FormClosed(object sender, FormClosedEventArgs e)
+{
+    posScaleComponent1.StopMonitoring();
+}
+```
+
+Open classic-sample/Sadr.PosScale.Compatibility.Sample.csproj for the complete Designer-managed example. Use full Framework targeting tools supported by your Visual Studio; retarget the sample if necessary. For modern Windows .NET, use nuget/ as a local package source and install Sadr.PosScale.Sdk.Compatibility 0.1.5, with NuGet.org available for dependencies. net40 and net5.0-windows assets are included; tested live on Framework-targeted and .NET 10 applications, not every intermediate runtime or IDE. Modern Designer discovery must be checked on your IDE.
+
+GetWeightAsync, ZeroAsync, TareAsync, ClearTareAsync, SetManualTareAsync(int grams) are available on the component. Manual tare is an integer from 1 to 9990 grams. Do not block UI with Wait/Result. Use fresh valid stable readings immediately before a sale when required; never treat an invalid reading as zero or retry uncertain commands automatically. Stability is a software estimate.
+
+## 3. Web integration
+See docs/WEB.md and samples/Sadr.PosScale.Web.Sample/README.md. On the scale PC use the installed local Runtime UI at http://127.0.0.1:18765/ to verify connectivity. The independent sample requires a trusted HTTPS origin registered in Runtime settings and authorized per-installation token. Serve the package root, including assets/brand/SadrLogo.png. Never embed tokens in code, URLs or persistent browser storage. Do not expose the loopback API to the Internet.
+
+API base: http://127.0.0.1:18765/api/v1/ (configurable port). Authorization: Bearer <installation token>. GET weight or status returns status, isConnected, kilograms (number/null), stability, sampledAtUtc, isValid, isStable. POST zero, tare, clear-tare have no body. POST manual-tare uses application/json and {"grams":250}. Commands return {"success":true} or an errorCode. Only explicit operator actions may mutate the scale. Node mock test: node samples/Sadr.PosScale.Web.Sample/test.mjs. Browser/hardware testing remains separate.
+
+Display the official SADR name/logo per docs/BRAND-GUIDELINES.md. Personal developer credit is not required in your UI. Contact your SADR technical representative for support. Report error code, SDK/runtime version, target framework and reproduction steps; never share the token. 
+
+The sample files, DLL, installer and logo are distributed in the developer ZIP under [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases), subject to authorization. Paths in this guide are relative to the extracted ZIP; some document names in the ZIP retain their PARTNER- prefix.
+
+## Support / خدمات و پشتیبانی
+
+Tozin Sadr Engineering — شرکت مهندسی توزین صدر
+
+021-91090644 | [sadrgroup.ir](https://sadrgroup.ir)
