@@ -32,6 +32,15 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 
 [اعتبارسنجی نمونه‌کدهای مستندات / Documentation checks](docs/DOCS-VALIDATION.md)
 
+## همه نمونه‌ها / Integration samples
+
+[**مشاهده تمام نمونه‌ها / Browse all samples**](samples/README.md)
+
+| نمونه | سورس | راهنما |
+|---|---|---|
+| C# WinForms | [Classic C#](samples/Sadr.PosScale.CSharp.Sample/README.md) | [فارسی](docs/CSHARP.fa.md) / [English](docs/CSHARP.md) |
+| JavaScript / Web | [Web sample](samples/Sadr.PosScale.Web.Sample/README.md) | [فارسی](docs/WEB.fa.md) / [English](docs/WEB.md) |
+
 ## نمونه‌های VB.NET و Delphi / Additional Windows samples
 
 | زبان | روش اتصال | مستندات | وضعیت |
