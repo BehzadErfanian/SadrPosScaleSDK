@@ -1,5 +1,7 @@
 # Local HTTP API v1
 
+[فارسی](HTTP-API.fa.md)
+
 Base URL: `http://127.0.0.1:18765/api/v1/` (default port, configurable). Every API request requires `Authorization: Bearer <installation token>`. Obtain the token through authorized settings. Never put it in source, URL, logs or persistent browser storage.
 
 | Method | Path | Body |

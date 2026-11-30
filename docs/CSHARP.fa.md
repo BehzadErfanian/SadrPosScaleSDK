@@ -1,5 +1,7 @@
 # اتصال C# و Visual Studio — SDK 0.1.5
 
+[English](CSHARP.md)
+
 ابتدا [نصب و راه‌اندازی](INSTALL.fa.md) را کامل کنید. namespace نسخه سازگاری: `Sadr.PosScale.Sdk.Compatibility`. برای SDK نیازی به COM، IP، BaudRate یا HTTP Token نیست.
 
 ## انتخاب روش
@@ -69,9 +71,9 @@ private void Form1_FormClosed(object sender, FormClosedEventArgs e)
 ```
 اجرای فرم با F5؛ تغییر وزن ترازو باید عنوان فرم را تغییر دهد. این مثال حداقلی برای تست است، نه رابط نهایی فروش. در محصول واقعی آخرین Snapshot را نگه دارید و با UI Timer (مثلاً 100 ms) IsFresh را مجدداً بررسی کنید تا حتی در نبود رویداد جدید، وزن منقضی حذف شود. در زمان ثبت فروش یک خواندن تازه انجام دهید. StartMonitoring بعد از نمایش فرم روی UI Thread فراخوانی شود، نه در Designer.
 
-## ۳. فرمان‌های روزمره با C# 5+ / async
+## ۳. فرمان‌های روزمره با C# 5+ / async (Framework 4.5+ یا .NET جدید)
 
-یک Button ایجاد و رویداد Click آن را متصل کنید. مثال Zero:
+این مثال نیازمند C# 5+ و APIهای await سازگار (Framework 4.5+ یا .NET جدید) است؛ برای Framework 4.0 با ابزار استاندارد از بخش بعد استفاده کنید. یک Button با نام btnZero ایجاد و رویداد Click آن را متصل کنید. مثال Zero:
 ```csharp
 private async void btnZero_Click(object sender, EventArgs e)
 {

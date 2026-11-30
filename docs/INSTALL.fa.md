@@ -1,5 +1,7 @@
 # نصب و راه‌اندازی SDK صدر — 0.1.5
 
+[English](INSTALL.md)
+
 این سند مربوط به Developer Preview نسخه 0.1.5 است. [دریافت ZIP](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.1.5-preview/SADR-POS-Scale-SDK-0.1.5-Partner-Preview.zip)؛ [صفحه انتشار](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview). تأیید شرایط ارزیابی، سیستم آزمایشگاهی و دسترسی مدیر ویندوز برای نصب و تنظیمات لازم است. نصب‌کننده فعلاً بدون امضای دیجیتال است؛ از منبع معتبر و هش منتشرشده استفاده کنید، تنظیمات امنیتی سیستم را غیرفعال نکنید.
 
 ## ۱. محتویات بسته

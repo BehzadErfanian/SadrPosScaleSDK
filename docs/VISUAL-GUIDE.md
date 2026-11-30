@@ -2,6 +2,8 @@
 
 Actual screenshots from the tested Windows developer preview. [Download](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview) · [English quickstart](QUICKSTART.md) · [Persian installation guide](INSTALL.fa.md).
 
+[Full English installation](INSTALL.md) · [C#](CSHARP.md) · [Web](WEB.md) · [Troubleshooting](TROUBLESHOOTING.md)
+
 ## Installer
 
 Use an authorized evaluation workstation. The unsigned preview has a known blank agreement-text area. Read and accept the separately supplied evaluation terms before proceeding; a checked box does not substitute for readable terms. If not authorized, stop installation.

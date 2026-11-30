@@ -1,5 +1,7 @@
 # SDK reference / مرجع فنی SDK — 0.1.5
 
+[فارسی](SDK-REFERENCE.fa.md)
+
 Assembly: Sadr.PosScale.Sdk.Compatibility.dll; namespace: `Sadr.PosScale.Sdk.Compatibility`. Full Framework net40 and Windows net5.0-windows package assets. The SDK talks to the installed local Runtime; it does not own COM and needs no HTTP token.
 
 ## PosScaleComponent
@@ -54,7 +56,7 @@ ReadingStatus values: Unknown (no sample), Valid (usable snapshot), Disconnected
 
 Synchronous methods: GetWeight() → ScaleReading; Zero(), Tare(), ClearTare(), SetManualTare(int grams) → void. The same async methods and optional CancellationToken as component above are available. Use asynchronous calls on UI threads. No StartMonitoring on direct client. The direct read returns Runtime's current snapshot rather than initiating a unique hardware acquisition.
 
-C# 5+ example for WPF/WinForms/other async callers:
+C# 5+ example for WPF/WinForms/other async callers (Framework 4.5+ or modern .NET):
 ```csharp
 using System;
 using System.Threading.Tasks;

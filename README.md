@@ -18,16 +18,19 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 
 ## از کجا شروع کنم؟
 
-| نیاز شما | راهنما |
-|---|---|
-| اولین نصب، تنظیم پورت، تست ترازو | [نصب و راه‌اندازی](docs/INSTALL.fa.md) |
-| WinForms و کامپوننت Visual Studio | [راهنمای گام‌به‌گام C#](docs/CSHARP.fa.md) |
-| WPF، Console یا استفاده بدون کامپوننت | [مرجع SDK و مثال مستقیم](docs/SDK-REFERENCE.md) |
-| نرم‌افزار تحت وب، JavaScript | [راهنمای وب فارسی](docs/WEB.fa.md) |
-| فراخوانی REST API | [HTTP API v1](docs/HTTP-API.md) |
-| اشکال در نصب یا دریافت وزن | [عیب‌یابی و چک‌لیست پذیرش](docs/TROUBLESHOOTING.fa.md) |
-| مرور سریع فارسی / English | [فارسی](docs/QUICKSTART.fa.md) / [English](docs/QUICKSTART.md) |
-| لوگو و شرایط ارزیابی | [Brand guidelines](docs/BRAND-GUIDELINES.md) / [Evaluation terms](docs/EVALUATION.md) |
+| نیاز شما | فارسی | English |
+|---|---|---|
+| اولین نصب، تنظیم پورت، تست ترازو | [نصب و راه‌اندازی](docs/INSTALL.fa.md) | [Installation](docs/INSTALL.md) |
+| WinForms و کامپوننت Visual Studio | [راهنمای C#](docs/CSHARP.fa.md) | [C# guide](docs/CSHARP.md) |
+| WPF، Console یا استفاده بدون کامپوننت | [مرجع SDK](docs/SDK-REFERENCE.fa.md) | [SDK reference](docs/SDK-REFERENCE.md) |
+| نرم‌افزار تحت وب، JavaScript | [راهنمای وب](docs/WEB.fa.md) | [Web guide](docs/WEB.md) |
+| فراخوانی REST API | [HTTP API فارسی](docs/HTTP-API.fa.md) | [HTTP API v1](docs/HTTP-API.md) |
+| اشکال در نصب یا دریافت وزن | [عیب‌یابی](docs/TROUBLESHOOTING.fa.md) | [Troubleshooting](docs/TROUBLESHOOTING.md) |
+| سؤالات متداول | [FAQ فارسی](docs/FAQ.fa.md) | [FAQ](docs/FAQ.md) |
+| مرور سریع | [شروع سریع](docs/QUICKSTART.fa.md) | [Quickstart](docs/QUICKSTART.md) |
+| لوگو و شرایط ارزیابی | [راهنمای برند](docs/BRAND-GUIDELINES.md) | [Evaluation terms](docs/EVALUATION.md) |
+
+[اعتبارسنجی نمونه‌کدهای مستندات / Documentation checks](docs/DOCS-VALIDATION.md)
 
 ## معماری
 
