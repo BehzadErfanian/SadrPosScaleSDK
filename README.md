@@ -32,6 +32,15 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 
 [اعتبارسنجی نمونه‌کدهای مستندات / Documentation checks](docs/DOCS-VALIDATION.md)
 
+## نمونه‌های VB.NET و Delphi / Additional Windows samples
+
+| زبان | روش اتصال | مستندات | وضعیت |
+|---|---|---|---|
+| VB.NET | SDK / WinForms | [فارسی](docs/VB.NET.fa.md) · [English](docs/VB.NET.md) | تست وزن و کلیدها روی net40 و .NET 10 موفق / Functional test passed |
+| Delphi | Local HTTP / VCL | [فارسی](docs/DELPHI.fa.md) · [English](docs/DELPHI.md) | آزمایشی، کامپایل نشده / Experimental, not compiled or tested |
+
+Source-only samples are available under `samples/`; the original release ZIP remains unchanged. Obtain the authorized Developer Runtime, DLL/NuGet and brand assets from Releases. Delphi feedback is welcome; no Delphi compatibility is certified yet.
+
 ## معماری
 
 ```mermaid

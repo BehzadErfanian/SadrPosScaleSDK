@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework Condition="'$(SadrSampleTarget)' == ''">net40</TargetFramework>
+    <TargetFramework Condition="'$(SadrSampleTarget)' != ''">$(SadrSampleTarget)</TargetFramework>
+    <UseWindowsForms Condition="'$(TargetFramework)' != 'net40'">true</UseWindowsForms>
+    <RootNamespace>Sadr.PosScale.VbSample</RootNamespace>
+    <StartupObject>Sadr.PosScale.VbSample.Program</StartupObject>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <LangVersion>10</LangVersion>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <Company>Tozin Sadr Engineering</Company>
+    <Product>SADR POS Scale VB.NET Sample</Product>
+    <Version>0.1.5</Version>
+    <ApplicationIcon>$(SadrBrandDirectory)/Sadr.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SadrBrandDirectory Condition="'$(SadrBrandDirectory)' == ''">../../assets/brand</SadrBrandDirectory>
+    <ApplicationIcon>$(SadrBrandDirectory)/Sadr.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net40'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="MainForm.vb"><SubType>Form</SubType></Compile>
+    <Compile Update="MainForm.Designer.vb"><DependentUpon>MainForm.vb</DependentUpon></Compile>
+    <Reference Include="Sadr.PosScale.Sdk.Compatibility" Condition="'$(SadrSdkDllPath)' != ''">
+      <HintPath>$(SadrSdkDllPath)</HintPath><Private>true</Private>
+    </Reference>
+    <PackageReference Include="Sadr.PosScale.Sdk.Compatibility" Version="0.1.5" Condition="'$(SadrSdkDllPath)' == ''" />
+    <EmbeddedResource Include="$(SadrBrandDirectory)/SadrLogo.png" LogicalName="SADR.Brand.Logo" />
+  </ItemGroup>
+</Project>
