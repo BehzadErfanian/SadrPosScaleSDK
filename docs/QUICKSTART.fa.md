@@ -1,4 +1,4 @@
-# راهنمای شروع سریع — SDK ترازوهای فروشگاهی صدر ۰٫۱٫۵
+# راهنمای شروع سریع — Runtime 0.2.9 / SDK 0.1.5
 
 شرکت مهندسی توزین صدر | Tozin Sadr Engineering
 
@@ -8,7 +8,9 @@
 
 ## ۱. نصب
 
-در ویندوز x64 پشتیبانی‌شده، برنامه‌های صدر را ببندید و از تنظیمات پشتیبان بگیرید. اگر Manager نصب است با هماهنگی صدر آن را حذف کنید؛ دو Edition همزمان نصب نمی‌شوند. فایل MSI پوشه installer را نصب کنید. سرویس و نمایشگر وزن نصب می‌شوند. پورت COM را در تنظیمات مشخص و وزن را بررسی کنید. نرم‌افزار شما مستقیماً پورت سریال را باز نمی‌کند.
+[Developer MSI 0.2.9](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi) و [SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi.sha256.txt) را دریافت کنید. طبق [راهنمای نصب و ارتقا](INSTALL.fa.md) هش را کنترل کنید و در ویندوز x64 پشتیبانی‌شده نصب کنید. برای ارتقا، کد و DLL/NuGet قبلی را تغییر ندهید. در تب ترازو، مدل، COM و BaudRate واقعی و برای LSG منبع Stable را انتخاب کنید؛ سپس وزن را در نمایشگر بررسی کنید. [جدول مدل‌ها](MODEL-SUPPORT.md). نرم‌افزار شما مستقیماً COM را باز نمی‌کند.
+
+[دانلود SDK ثابت 0.1.5 و نمونه‌ها](SDK-FILES.md).
 
 ## ۲. اتصال نرم‌افزار سی‌شارپ
 
@@ -30,7 +32,7 @@
 
 نام و لوگوی رسمی صدر در بخش توزین یا تنظیمات اتصال نمایش داده شود. فایل لوگو در assets/brand است. نیازی به درج نام شخص توسعه‌دهنده در UI نیست. مشکلات را با ذکر نسخه SDK، Runtime، Target Framework و مراحل بازتولید به نماینده فنی صدر اطلاع دهید؛ کلید اتصال را ارسال نکنید.
 
-شرایط پیشنهادی ارزیابی در docs/EVALUATION.md است و قبل از ارسال نیازمند تأیید شرکت صدر و پذیرش کتبی دریافت‌کننده است. این بسته انتشار رسمی عمومی نیست.
+شرایط پیشنهادی ارزیابی در docs/EVALUATION.md است و قبل از ارسال نیازمند تأیید شرکت صدر و پذیرش کتبی دریافت‌کننده است. این نسخه به‌صورت عمومی برای ارزیابی فنی مجاز منتشر شده است و انتشار تولیدی نیست.
 
 The verified DLL/XML, NuGet, samples and brand assets are in the repository. See [SDK files](SDK-FILES.md). Obtain the Developer Runtime separately from [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases), subject to authorization. The original ZIP remains historical.
 
