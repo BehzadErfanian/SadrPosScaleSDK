@@ -1,5 +1,7 @@
 # SDK reference / مرجع فنی SDK — 0.1.5
 
+> The 0.1.5 SDK contract is retained by the multi-model Runtime 0.2.9. See [model capabilities and limitations](MODEL-SUPPORT.md); unavailable commands return operation_not_supported.
+
 [فارسی](SDK-REFERENCE.fa.md)
 
 Assembly: Sadr.PosScale.Sdk.Compatibility.dll; namespace: `Sadr.PosScale.Sdk.Compatibility`. Full Framework net40 and Windows net5.0-windows package assets. The SDK talks to the installed local Runtime; it does not own COM and needs no HTTP token.
@@ -42,13 +44,13 @@ Immutable snapshot. Invalid measurements have no numeric weight.
 | Status | ReadingStatus | classification |
 | IsConnected | bool | board connection, not proof of valid weight |
 | Kilograms | decimal? | kilograms or null; numeric zero is valid |
-| Stability | StabilityStatus | software stability classification |
+| Stability | StabilityStatus | effective Runtime stability classification |
 | SampledAtUtc | DateTimeOffset? | Runtime sample timestamp |
 | IsValid | bool | connected valid measurement with value and timestamp |
 | IsStable | bool | valid plus Stable; check freshness separately |
 | IsFresh | bool | validity plus age from -25 ms inclusive to less than 400 ms at current UTC |
 
-ReadingStatus values: Unknown (no sample), Valid (usable snapshot), Disconnected (board unavailable), Stale (expired), OutOfRange (outside measurement range), ServiceMode (ordinary weighing unavailable), Invalid (unusable). StabilityStatus: Unknown, Unstable, Stable. Stable is a software estimate, not metrological certification.
+ReadingStatus values: Unknown (no sample), Valid (usable snapshot), Disconnected (board unavailable), Stale (expired), OutOfRange (outside measurement range), ServiceMode (ordinary weighing unavailable), Invalid (unusable). StabilityStatus: Unknown, Unstable, Stable. In the original Runtime Stable is a software estimate; multi-model Runtime uses the configured source (software or LSG hardware). Neither is metrological certification.
 
 برای نمایش وزن ReadingReceived و IsFresh را ملاک قرار دهید. برای فروش، GetWeightAsync را مجدداً صدا بزنید و بلافاصله قبل از ثبت از اعتبار، تازگی و در صورت نیاز پایداری مطمئن شوید. حتی IsStable به تنهایی کافی نیست. وزن قبلی را در صورت خطا استفاده نکنید.
 
