@@ -6,15 +6,17 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 
 ![نمایشگر وزن؛ 0.505 kg، وضعیت متصل و پایدار و سه فرمان روزمره.](docs/images/v0.1.5/07-floating-display.png)
 
-*نمایشگر وزن؛ 0.505 kg، وضعیت متصل و پایدار و سه فرمان روزمره.*
+*تصویر تاریخی نسخه 0.1.5؛ نمایشگر وزن و فرمان‌های POS Scale. ظاهر و تنظیمات نسخه 0.2.9 تغییر کرده‌اند.*
 
-[Visual walkthrough (English)](docs/VISUAL-GUIDE.md) · راهنماهای فارسی تصویری در بخش «از کجا شروع کنم؟» در دسترس‌اند.
+[Historical 0.1.5 visual walkthrough (English)](docs/VISUAL-GUIDE.md) · راهنماهای فارسی تصویری در بخش «از کجا شروع کنم؟» در دسترس‌اند.
 
 ## Runtime چندمدلی — 0.2.9 Preview
 
-[راهنمای مدل‌ها، شماره برد، Stable و سرعت ارتباط / Multi-model guide](docs/MODEL-SUPPORT.md) · [نسخه‌های Runtime در Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases)
+[**دانلود Developer Runtime 0.2.9 — Windows x64 MSI**](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi) · [SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi.sha256.txt) · [Release notes](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.2.9-runtime-preview)
 
-برای ترازوهای T-PLUS، Vista PL، Vista B و LSG، Runtime چندمدلی 0.2.9 در نظر گرفته شده است؛ فایل نصب جدید را فقط پس از قرار گرفتن در Releases دریافت کنید. DLL، NuGet و نمونه‌های SDK همان 0.1.5 باقی می‌مانند. برای مدل‌های جدید، نصاب قدیمی داخل ZIP را با Developer Runtime جدید اشتباه نگیرید. انتشار این نسخه همچنان برای ارزیابی فنی مجاز است، نه استفاده عملیاتی.
+[راهنمای نصب و ارتقا](docs/INSTALL.fa.md) · [Installation and upgrade](docs/INSTALL.md) · [راهنمای مدل‌ها و Stable](docs/MODEL-SUPPORT.md)
+
+Runtime چندمدلی 0.2.9 در ۱ دسامبر ۲۰۲۶ منتشر شد و از POS Scale، T-PLUS، Vista 70، Vista Plus، Vista B و LSG پشتیبانی می‌کند. برای نصب یا ارتقا، MSI بالا را دریافت و هش آن را کنترل کنید. DLL، NuGet و نمونه‌های SDK همان 0.1.5 باقی می‌مانند. برای مدل‌های جدید، نصاب قدیمی داخل ZIP را با Developer Runtime جدید اشتباه نگیرید. انتشار این نسخه همچنان برای ارزیابی فنی مجاز است، نه استفاده عملیاتی.
 
 ## دریافت SDK توسعه‌دهندگان 0.1.5
 
@@ -29,7 +31,7 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 | Multi-target NuGet 0.1.5 | [NuGet](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/nuget/Sadr.PosScale.Sdk.Compatibility.0.1.5.nupkg) |
 | SHA256 | [Checksums](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/SDK-0.1.5-SHA256SUMS.txt) |
 
-[دانلود همه فایل‌ها و نمونه‌ها (ZIP ریپو)](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) · [آخرین نصاب Developer](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases)
+[دانلود همه فایل‌ها و نمونه‌ها (ZIP ریپو)](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) · [نصاب Developer 0.2.9](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi)
 
 لینک‌های مستقیم SDK به کامیت ثابت نسخه 0.1.5 اشاره می‌کنند؛ دانلود ZIP ریپو شامل نصاب Runtime نیست.
 
@@ -99,7 +101,7 @@ flowchart LR
 
 ## English
 
-Download the immutable SDK files directly above, or [download the repository](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) with all samples and guides. Obtain the authorized Developer Runtime separately from [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases). Start with the [English quickstart](docs/QUICKSTART.md), [SDK reference](docs/SDK-REFERENCE.md), [Web guide](docs/WEB.md) and [HTTP API](docs/HTTP-API.md). The original ZIP includes the older installer, DLL/XML, NuGet, complete sample projects and brand assets. Keep the SDK unchanged; see the [multi-model Runtime guide](docs/MODEL-SUPPORT.md) for the separate Runtime update and device-specific capabilities. The preview is for authorized evaluation, not production deployment.
+Download the immutable SDK files directly above, or [download the repository](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) with all samples and guides. Obtain the authorized [Developer Runtime 0.2.9 MSI](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi) and [SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi.sha256.txt) separately; see [installation and upgrade](docs/INSTALL.md). Start with the [English quickstart](docs/QUICKSTART.md), [SDK reference](docs/SDK-REFERENCE.md), [Web guide](docs/WEB.md) and [HTTP API](docs/HTTP-API.md). The original ZIP includes the older installer, DLL/XML, NuGet, complete sample projects and brand assets. Keep the SDK unchanged; see the [multi-model Runtime guide](docs/MODEL-SUPPORT.md) for the separate Runtime update and device-specific capabilities. The preview is for authorized evaluation, not production deployment.
 
 © 2026 Tozin Sadr Engineering. All rights reserved except as expressly authorized.
 
