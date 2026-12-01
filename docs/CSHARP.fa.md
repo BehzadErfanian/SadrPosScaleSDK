@@ -1,5 +1,7 @@
 # اتصال C# و Visual Studio — SDK 0.1.5
 
+> [نصب Runtime 0.2.9](INSTALL.fa.md) · [SDK ثابت](SDK-FILES.md). فرمان‌ها فقط در مدل‌های پشتیبانی‌کننده قابل اجرا هستند؛ [جدول مدل‌ها](MODEL-SUPPORT.md). خطای operation_not_supported را مدیریت کنید.
+
 [English](CSHARP.md)
 
 ابتدا [نصب و راه‌اندازی](INSTALL.fa.md) را کامل کنید. namespace نسخه سازگاری: `Sadr.PosScale.Sdk.Compatibility`. برای SDK نیازی به COM، IP، BaudRate یا HTTP Token نیست.
@@ -17,7 +19,7 @@
 ## ۱. افزودن DLL به Toolbox (Framework)
 
 1. در VS یک Windows Forms App (.NET Framework) بسازید، مثلاً Target 4.8.
-2. روی References راست‌کلیک → Add Reference → Browse؛ DLL از dll/net40 بسته استخراج‌شده. XML کنار DLL باشد تا توضیحات IntelliSense در دسترس باشد.
+2. روی References راست‌کلیک → Add Reference → Browse؛ DLL از dll/net40 ریپوی عمومی. XML کنار DLL باشد تا توضیحات IntelliSense در دسترس باشد.
 3. Form1 را در Designer باز کنید. View → Toolbox (Ctrl+Alt+X). در Toolbox راست‌کلیک → Add Tab؛ نام SADR POS Scale.
 4. روی گروه راست‌کلیک → Choose Items → تب .NET Framework Components → Browse؛ همان DLL را انتخاب کنید. PosScaleComponent را تیک بزنید و OK.
 5. کامپوننت را روی فرم Drag & Drop کنید. این کنترل غیرتصویری است؛ در Component Tray پایین Designer دیده می‌شود، نه به شکل دکمه روی فرم.
@@ -99,17 +101,17 @@ private async void btnZero_Click(object sender, EventArgs e)
 
 ## ۴. C# 4 بدون async/await
 
-برای ابزارهای قدیمی، از ContinueWith روی UI scheduler استفاده کنید. الگوی کامل مدیریت Busy، خطا و بستن فرم در classic-sample/MainForm.cs وجود دارد. روی UI Thread از Task.Wait و Result مسدودکننده استفاده نکنید.
+برای ابزارهای قدیمی، از ContinueWith روی UI scheduler استفاده کنید. الگوی کامل مدیریت Busy، خطا و بستن فرم در samples/Sadr.PosScale.CSharp.Sample/MainForm.cs وجود دارد. روی UI Thread از Task.Wait و Result مسدودکننده استفاده نکنید.
 
 ## ۵. استفاده از NuGet در .NET جدید
 
-در Visual Studio: Tools → NuGet Package Manager → Package Manager Settings → Package Sources. پوشه nuget داخل ZIP را با یک نام مانند SADR Local اضافه کنید؛ nuget.org برای وابستگی‌های Microsoft فعال باشد. روی پروژه Manage NuGet Packages، منبع SADR Local، بسته Sadr.PosScale.Sdk.Compatibility نسخه 0.1.5 را نصب کنید. برای restore وابستگی‌ها از منابع مجاز استفاده کنید. پروژه باید Target Windows داشته باشد (مثلاً net10.0-windows). این بسته در NuGet.org به عنوان بسته عمومی صدر منتشر نشده است.
+در Visual Studio: Tools → NuGet Package Manager → Package Manager Settings → Package Sources. پوشه nuget در ریپوی عمومی را با یک نام مانند SADR Local اضافه کنید؛ nuget.org برای وابستگی‌های Microsoft فعال باشد. روی پروژه Manage NuGet Packages، منبع SADR Local، بسته Sadr.PosScale.Sdk.Compatibility نسخه 0.1.5 را نصب کنید. برای restore وابستگی‌ها از منابع مجاز استفاده کنید. پروژه باید Target Windows داشته باشد (مثلاً net10.0-windows). این بسته در NuGet.org به عنوان بسته عمومی صدر منتشر نشده است.
 
 Designer در پروژه‌های .NET جدید ممکن است روش کشف کامپوننت متفاوت داشته باشد. نصب بسته به تنهایی تضمین نمی‌کند Toolbox خودکار پر شود. اگر کامپوننت کشف نشد، برای اتصال مستقیم از PosScaleSdkClient استفاده کنید و نسخه IDE/Target را به پشتیبانی گزارش دهید.
 
 ## ۶. نمونه کامل و مرحله بعد
 
-classic-sample/Sadr.PosScale.Compatibility.Sample.csproj را باز کنید؛ DLL و برند داخل نمونه موجودند. F5، وزن، شمارنده نمونه و تغییر وزن، وضعیت اتصال و پایداری، فرمان‌ها و شمارنده خطاها را بررسی کنید. نمونه C# 4 از Task continuation استفاده می‌کند. راهنمای [مرجع کامل SDK](SDK-REFERENCE.md) و [عیب‌یابی](TROUBLESHOOTING.fa.md) را مطالعه کنید.
+samples/Sadr.PosScale.CSharp.Sample/Sadr.PosScale.Compatibility.Sample.csproj را باز کنید؛ DLL از مسیر مشترک ریپو و برند از منابع نمونه خوانده می‌شود. F5، وزن، شمارنده نمونه و تغییر وزن، وضعیت اتصال و پایداری، فرمان‌ها و شمارنده خطاها را بررسی کنید. نمونه C# 4 از Task continuation استفاده می‌کند. راهنمای [مرجع کامل SDK](SDK-REFERENCE.md) و [عیب‌یابی](TROUBLESHOOTING.fa.md) را مطالعه کنید.
 
 ---
 شرکت مهندسی توزین صدر | Tozin Sadr Engineering — خدمات: 021-91090644 — [sadrgroup.ir](https://sadrgroup.ir)
