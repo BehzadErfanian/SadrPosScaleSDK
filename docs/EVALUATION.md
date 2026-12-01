@@ -1,5 +1,7 @@
 # Partner evaluation terms — draft for written approval and acceptance
 
+> Historical draft for 0.1.5. Runtime 0.2.9 is also published as an unsigned evaluation preview; obtain version-specific company approval and written acceptance before use. This note does not approve or amend license terms. Record the separate Runtime MSI hash and the SDK version.
+
 Tozin Sadr Engineering (مهندسی توزین صدر), SDK/Developer Runtime 0.1.5. This draft is not effective without company approval and written acceptance by the named recipient.
 
 Upon that approval and acceptance, the named recipient may use the supplied SDK DLL, NuGet, samples and Developer Runtime without fee solely for internal development and evaluation of integrations with genuine SADR scales. No public distribution, third-party redistribution, production rollout or independent sale of this package is authorized by these evaluation terms. Further distribution and production terms require separate company approval.
