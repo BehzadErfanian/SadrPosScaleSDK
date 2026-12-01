@@ -20,7 +20,7 @@ net40 برای Framework 4.x و net5.0-windows برای .NET 5+ Windows طراح
 
 ### 5. چرا NuGet در NuGet.org پیدا نمی‌شود؟
 
-بسته 0.1.5 در ZIP است. پوشه nuget را به Package Sources اضافه کنید؛ NuGet.org برای وابستگی‌های Microsoft استفاده می‌شود.
+بسته 0.1.5 در ریپو موجود است؛ [دانلود فایل‌های SDK](SDK-FILES.md). پوشه nuget را به Package Sources اضافه کنید؛ NuGet.org برای وابستگی‌های Microsoft استفاده می‌شود.
 
 ### 6. برای WPF، Console یا برنامه بدون فرم چه کنم؟
 
