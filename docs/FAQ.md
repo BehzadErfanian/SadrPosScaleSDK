@@ -44,7 +44,7 @@ It reports first valid numeric weight and subsequent changes. Constant weight or
 
 ### 11. Is IsStable enough for a sale?
 
-No. Acquire a fresh valid snapshot immediately before use; check IsStable as required. Stability is a software estimate.
+No. Acquire a fresh valid snapshot immediately before use; check IsStable as required. Stability is a software estimate in the original Runtime; the multi-model Runtime reports the configured software or LSG hardware source. See [model support](MODEL-SUPPORT.md).
 
 ### 12. Can I retain the last weight after a disconnect?
 
