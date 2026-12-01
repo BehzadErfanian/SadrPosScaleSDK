@@ -1,5 +1,7 @@
 # مرجع HTTP API محلی v1 — نسخه 0.1.5
 
+> در Runtime چندمدلی 0.2.9، عملیات وابسته به مدل هستند؛ فرمان ناموجود HTTP 501 / operation_not_supported می‌دهد. منبع Stability می‌تواند نرم‌افزاری یا سخت‌افزاری LSG باشد. [مدل‌ها و محدودیت‌ها](MODEL-SUPPORT.md).
+
 [English](HTTP-API.md) · [راهنمای وب](WEB.fa.md)
 
 Base URL: `http://127.0.0.1:18765/api/v1/` (پورت پیش‌فرض قابل تنظیم). هر درخواست API به Authorization: Bearer <installation token> نیاز دارد. کلید 64 کاراکتر hex را از تنظیمات مجاز دریافت کنید؛ در سورس، URL، لاگ یا حافظه دائمی مرورگر قرار ندهید.
