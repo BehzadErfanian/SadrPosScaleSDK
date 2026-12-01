@@ -35,7 +35,8 @@
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Runtime.Serialization" />
     <Reference Include="Sadr.PosScale.Sdk.Compatibility">
-      <HintPath>lib\Sadr.PosScale.Sdk.Compatibility.dll</HintPath>
+      <HintPath Condition="Exists('..\..\dll\net40\Sadr.PosScale.Sdk.Compatibility.dll')">..\..\dll\net40\Sadr.PosScale.Sdk.Compatibility.dll</HintPath>
+      <HintPath Condition="!Exists('..\..\dll\net40\Sadr.PosScale.Sdk.Compatibility.dll')">lib\Sadr.PosScale.Sdk.Compatibility.dll</HintPath>
       <Private>true</Private>
     </Reference>
   </ItemGroup>
