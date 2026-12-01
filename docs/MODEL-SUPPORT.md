@@ -1,9 +1,9 @@
 # SADR multi-model Developer Runtime — 0.2.9 preview
-[Releases / نسخه‌ها](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases) · [SDK 0.1.5](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview)
+[Developer MSI](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi) · [SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi.sha256.txt) · [Release](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.2.9-runtime-preview) · [SDK 0.1.5](SDK-FILES.md)
 
 ## فارسی
 
-Runtime چندمدلی نسخه 0.2.9 برای ارزیابی فنی در نظر گرفته شده است. فایل نصب فقط زمانی قابل دریافت است که در Releases موجود باشد. بسته SDK نسخه 0.1.5 (DLL، NuGet و نمونه‌ها) تغییر نمی‌کند؛ برای مدل‌های جدید، فقط Developer Runtime را ارتقا دهید. نسخه قدیمی نصاب داخل ZIP اصلی 0.1.5 برای مدل‌های جدید کافی نیست.
+Runtime چندمدلی نسخه 0.2.9 در ۱ دسامبر ۲۰۲۶ برای ارزیابی فنی مجاز منتشر شده است. نصاب و هش آن از لینک‌های بالا در دسترس‌اند. بسته SDK نسخه 0.1.5 (DLL، NuGet و نمونه‌ها) تغییر نمی‌کند؛ برای مدل‌های جدید، فقط Developer Runtime را ارتقا دهید. نسخه قدیمی نصاب داخل ZIP اصلی 0.1.5 برای مدل‌های جدید کافی نیست.
 
 | مدل ترازو | گزینه تنظیمات | Zero / Tare | Clear / Manual Tare | منبع Stable |
 |---|---|---|---|---|
@@ -21,11 +21,11 @@ Runtime چندمدلی نسخه 0.2.9 برای ارزیابی فنی در نظر
 - وزن تازه و معتبر و در صورت نیاز پایدار را بلافاصله پیش از ثبت دریافت کنید. null یا وضعیت قطع ارتباط را صفر ندانید. مقدار منقضی را استفاده نکنید.
 - پیش از ارتقا، فروش را متوقف کنید، از تنظیمات/اطلاعات لازم نسخه پشتیبان داشته باشید، از حالت سرویس خارج شوید و نمایشگر را ببندید. پس از نصب، مدل و COM و سرعت و پایداری را بررسی کنید. از نصب‌کننده Developer فقط استفاده کنید؛ ابزارهای خصوصی مدیریت ارائه نمی‌شوند.
 
-[راهنمای نصب نسخه 0.1.5 (تصاویر تاریخی)](INSTALL.fa.md) · [مرجع SDK](SDK-REFERENCE.fa.md) · [HTTP API](HTTP-API.fa.md)
+[راهنمای نصب و ارتقا 0.2.9](INSTALL.fa.md) · [مرجع SDK](SDK-REFERENCE.fa.md) · [HTTP API](HTTP-API.fa.md)
 
 ## English
 
-The multi-model Runtime 0.2.9 preview is intended for authorized technical evaluation. Download the Developer MSI only when it is listed in Releases. Keep the original SDK 0.1.5 DLL/NuGet and samples; upgrade the installed Runtime only. The original ZIP contains an older installer that does not support the new models.
+The multi-model Runtime 0.2.9 preview is intended for authorized technical evaluation. The Developer MSI and SHA256 were published on December 1, 2026; use the links above. Keep the original SDK 0.1.5 DLL/NuGet and samples; upgrade the installed Runtime only. The original ZIP contains an older installer that does not support the new models.
 
 | Scale | Settings selection | Zero / Tare | Clear / Manual Tare | Stable source |
 |---|---|---|---|---|
@@ -43,6 +43,6 @@ The public local IPC/HTTP v1 contract is unchanged. Unsupported operations retur
 
 Stop sales, back up necessary settings, exit maintenance mode and close Floating Display before an authorized upgrade. Verify model, COM, baud, connection and weight afterwards. Only the Developer installer is publicly distributed.
 
-[Historical 0.1.5 installation guide](INSTALL.md) · [SDK reference](SDK-REFERENCE.md) · [HTTP API](HTTP-API.md)
+[Runtime 0.2.9 installation and upgrade](INSTALL.md) · [SDK reference](SDK-REFERENCE.md) · [HTTP API](HTTP-API.md)
 
 **Evaluation only:** the installer is unsigned; approved evaluation terms and written acceptance are required. Production licensing, signing and complete clean-machine acceptance remain separate. See [evaluation terms](EVALUATION.md).
