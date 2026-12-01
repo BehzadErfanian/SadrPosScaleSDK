@@ -6,15 +6,15 @@
 
 ## نصب
 
-ابتدا [Runtime](INSTALL.fa.md) را نصب و پورت COM را تنظیم کنید. ZIP نسخه 0.1.5 و SHA256 آن را دریافت کنید؛ هش را بررسی و بسته را استخراج کنید. سورس نمونه VB.NET در ریپوی عمومی است و داخل ZIP قبلی نیست. ریپو را Clone یا Download کنید.
+ابتدا [Runtime](INSTALL.fa.md) را نصب و پورت COM را تنظیم کنید. ریپو را Clone یا Download کنید؛ DLL، NuGet، هش‌ها و فایل‌های برند داخل ریپو موجودند. [فایل‌های SDK](SDK-FILES.md).
 
 همان DLL و کامپوننت PosScaleComponent نسخه C# برای VB.NET استفاده می‌شود. نیازی به Token، DLL جدید یا ارتباط مستقیم سریال نیست.
 
 ## ساخت پروژه
 
-در PowerShell ریشه ریپوی عمومی، مسیر بسته استخراج‌شده را تنظیم کنید (مسیر نمونه را تغییر دهید):
+در PowerShell ریشه ریپوی عمومی:
 
-    $Package = "C:\SADR\SDK015"
+    $Package = (Get-Location).Path
     $Dll = Join-Path $Package "dll\net40\Sadr.PosScale.Sdk.Compatibility.dll"
     $Brand = Join-Path $Package "assets\brand"
     $Project = ".\samples\Sadr.PosScale.Vb.Sample\Sadr.PosScale.Vb.Sample.vbproj"
