@@ -1,4 +1,6 @@
-# سؤالات متداول توسعه‌دهندگان — 0.1.5
+# سؤالات متداول توسعه‌دهندگان — Runtime 0.2.9 / SDK 0.1.5
+
+> [نصب و ارتقا Runtime 0.2.9](INSTALL.fa.md) · [SDK ثابت 0.1.5](SDK-FILES.md) · [جدول مدل‌ها](MODEL-SUPPORT.md). برای افزودن مدل‌های جدید DLL و NuGet را تغییر ندهید؛ فقط Runtime را ارتقا دهید. نبود کلید در Vista B و LSG طبیعی است.
 
 [English](FAQ.md) · [راهنمای نصب](INSTALL.fa.md) · [عیب‌یابی](TROUBLESHOOTING.fa.md)
 
@@ -28,7 +30,7 @@ net40 برای Framework 4.x و net5.0-windows برای .NET 5+ Windows طراح
 
 ### 7. چرا در Framework 4.0 async/await کامپایل نمی‌شود؟
 
-ابزار استاندارد C#4/Framework4.0 await را پشتیبانی نمی‌کند؛ از ContinueWith با UI scheduler مانند classic-sample استفاده کنید. مثال async برای C#5+ و Framework4.5+ یا .NET جدید است.
+ابزار استاندارد C#4/Framework4.0 await را پشتیبانی نمی‌کند؛ از ContinueWith با UI scheduler مانند نمونه C# ریپو استفاده کنید. مثال async برای C#5+ و Framework4.5+ یا .NET جدید است.
 
 ### 8. وزن بر حسب چیست و چگونه صفر را تشخیص دهم؟
 
