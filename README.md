@@ -20,7 +20,18 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 
 [**راهنمای DLL، NuGet و فایل‌های ثابت SDK**](docs/SDK-FILES.md) · [نمونه‌ها](samples/README.md)
 
-از این پس SDK و Runtime جداگانه ارائه می‌شوند. فایل‌های ثابت SDK از بسته اصلی با کنترل هش به مسیرهای `dll/net40` و `nuget` در ریپو منتقل می‌شوند؛ تا زمان ثبت این فایل‌ها، از ZIP تاریخی زیر استفاده کنید. نسخه‌های جدید Releases فقط نصب‌کننده Developer و SHA256 آن را خواهند داشت.
+از این پس SDK و Runtime جداگانه ارائه می‌شوند. فایل‌های ثابت SDK نسخه 0.1.5 از بسته اصلی منتقل شده‌اند و SHA256 هر سه فایل در GitHub تأیید شده است. نسخه‌های جدید Releases فقط نصب‌کننده Developer و SHA256 آن را خواهند داشت.
+
+| فایل / File | دانلود / Download |
+|---|---|
+| .NET Framework 4.x DLL | [DLL](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/dll/net40/Sadr.PosScale.Sdk.Compatibility.dll) |
+| IntelliSense XML | [XML](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/dll/net40/Sadr.PosScale.Sdk.Compatibility.xml) |
+| Multi-target NuGet 0.1.5 | [NuGet](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/nuget/Sadr.PosScale.Sdk.Compatibility.0.1.5.nupkg) |
+| SHA256 | [Checksums](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/SDK-0.1.5-SHA256SUMS.txt) |
+
+[دانلود همه فایل‌ها و نمونه‌ها (ZIP ریپو)](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) · [آخرین نصاب Developer](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases)
+
+لینک‌های مستقیم SDK به کامیت ثابت نسخه 0.1.5 اشاره می‌کنند؛ دانلود ZIP ریپو شامل نصاب Runtime نیست.
 
 ### بسته تاریخی (بدون تغییر)
 
@@ -88,7 +99,7 @@ flowchart LR
 
 ## English
 
-Download the ZIP from [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview). Start with the [English quickstart](docs/QUICKSTART.md), [SDK reference](docs/SDK-REFERENCE.md), [Web guide](docs/WEB.md) and [HTTP API](docs/HTTP-API.md). The original ZIP includes the older installer, DLL/XML, NuGet, complete sample projects and brand assets. Keep the SDK unchanged; see the [multi-model Runtime guide](docs/MODEL-SUPPORT.md) for the separate Runtime update and device-specific capabilities. The preview is for authorized evaluation, not production deployment.
+Download the immutable SDK files directly above, or [download the repository](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) with all samples and guides. Obtain the authorized Developer Runtime separately from [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases). Start with the [English quickstart](docs/QUICKSTART.md), [SDK reference](docs/SDK-REFERENCE.md), [Web guide](docs/WEB.md) and [HTTP API](docs/HTTP-API.md). The original ZIP includes the older installer, DLL/XML, NuGet, complete sample projects and brand assets. Keep the SDK unchanged; see the [multi-model Runtime guide](docs/MODEL-SUPPORT.md) for the separate Runtime update and device-specific capabilities. The preview is for authorized evaluation, not production deployment.
 
 © 2026 Tozin Sadr Engineering. All rights reserved except as expressly authorized.
 
