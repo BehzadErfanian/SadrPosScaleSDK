@@ -6,15 +6,15 @@
 
 ## Setup
 
-Install and configure the Developer Runtime using [Installation](INSTALL.md). Download the release ZIP and SHA256 sidecar, verify the hash, and extract the ZIP to a known folder. The online sample source is separate from that ZIP. Clone/download this repository.
+Install and configure the Developer Runtime using [Installation](INSTALL.md). Clone/download this repository; the verified DLL, NuGet and brand assets are included. See [SDK files](SDK-FILES.md).
 
 The VB project uses the same Sadr.PosScale.Sdk.Compatibility DLL and PosScaleComponent as C#. No new DLL or HTTP token is needed.
 
 ## Build and run
 
-In PowerShell at this repository root, set the actual extracted ZIP folder (adjust C:\SADR\SDK015):
+In PowerShell at this repository root:
 
-    $Package = "C:\SADR\SDK015"
+    $Package = (Get-Location).Path
     $Dll = Join-Path $Package "dll\net40\Sadr.PosScale.Sdk.Compatibility.dll"
     $Brand = Join-Path $Package "assets\brand"
     $Project = ".\samples\Sadr.PosScale.Vb.Sample\Sadr.PosScale.Vb.Sample.vbproj"
