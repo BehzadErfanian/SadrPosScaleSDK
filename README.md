@@ -10,7 +10,13 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 
 [Visual walkthrough (English)](docs/VISUAL-GUIDE.md) · راهنماهای فارسی تصویری در بخش «از کجا شروع کنم؟» در دسترس‌اند.
 
-## دریافت نسخه توسعه‌دهندگان 0.1.5
+## Runtime چندمدلی — 0.2.9 Preview
+
+[راهنمای مدل‌ها، شماره برد، Stable و سرعت ارتباط / Multi-model guide](docs/MODEL-SUPPORT.md) · [نسخه‌های Runtime در Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases)
+
+برای ترازوهای T-PLUS، Vista PL، Vista B و LSG، Runtime چندمدلی 0.2.9 در نظر گرفته شده است؛ فایل نصب جدید را فقط پس از قرار گرفتن در Releases دریافت کنید. DLL، NuGet و نمونه‌های SDK همان 0.1.5 باقی می‌مانند. برای مدل‌های جدید، نصاب قدیمی داخل ZIP را با Developer Runtime جدید اشتباه نگیرید. انتشار این نسخه همچنان برای ارزیابی فنی مجاز است، نه استفاده عملیاتی.
+
+## دریافت SDK توسعه‌دهندگان 0.1.5 (بسته اصلی)
 
 [**دانلود بسته کامل SDK و Developer Installer**](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.1.5-preview/SADR-POS-Scale-SDK-0.1.5-Partner-Preview.zip) · [صفحه انتشار و SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview)
 
@@ -68,15 +74,15 @@ flowchart LR
 - Full .NET Framework 4.x: DLL هدف net40؛ برای پروژه‌های جدید Framework از 4.8/4.8.1 پشتیبانی‌شده استفاده کنید.
 - .NET 5+ Windows: بسته NuGet چندهدفه با دارایی net5.0-windows؛ .NET 10 در تست عملی استفاده شده است. نسخه‌های قدیمی خارج از پشتیبانی مایکروسافت برای استقرار جدید توصیه نمی‌شوند.
 - نمونه WinForms با هر شش رویداد، JavaScript و HTTP API. همه نسخه‌های میانی، IDEها و مرورگرها جداگانه تأیید نشده‌اند.
-- وزن kg، Zero، Tare، Clear Tare، Manual Tare (1–9990 g). کالیبراسیون و تغییر وزن خارج از API عمومی هستند.
+- وزن kg و فرمان‌های Zero، Tare، Clear Tare، Manual Tare (1–9990 g) در مدل‌های پشتیبانی‌کننده. برای Runtime چندمدلی، [جدول قابلیت‌ها و محدودیت علامت وزن Vista](docs/MODEL-SUPPORT.md) را ببینید. کالیبراسیون و تغییر وزن خارج از API عمومی هستند.
 
 ## پیش از ثبت فروش
 
-وزن معتبر، تازه و در صورت نیاز پایدار را بلافاصله پیش از ثبت مجدداً دریافت کنید. مقدار null یا وزن منقضی را صفر فرض نکنید. Stability تخمین نرم‌افزاری است. فرمان با نتیجه نامشخص را خودکار تکرار نکنید. API محلی را روی اینترنت منتشر نکنید.
+وزن معتبر، تازه و در صورت نیاز پایدار را بلافاصله پیش از ثبت مجدداً دریافت کنید. مقدار null یا وزن منقضی را صفر فرض نکنید. Stability در Runtime چندمدلی تابع منبع انتخاب‌شده است (نرم‌افزاری یا سخت‌افزاری LSG)؛ گواهی اندازه‌شناسی نیست. فرمان با نتیجه نامشخص را خودکار تکرار نکنید. API محلی را روی اینترنت منتشر نکنید.
 
 ## English
 
-Download the ZIP from [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview). Start with the [English quickstart](docs/QUICKSTART.md), [SDK reference](docs/SDK-REFERENCE.md), [Web guide](docs/WEB.md) and [HTTP API](docs/HTTP-API.md). The ZIP includes the installer, DLL/XML, NuGet, complete sample projects and brand assets. The preview is for authorized evaluation, not production deployment.
+Download the ZIP from [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview). Start with the [English quickstart](docs/QUICKSTART.md), [SDK reference](docs/SDK-REFERENCE.md), [Web guide](docs/WEB.md) and [HTTP API](docs/HTTP-API.md). The original ZIP includes the older installer, DLL/XML, NuGet, complete sample projects and brand assets. Keep the SDK unchanged; see the [multi-model Runtime guide](docs/MODEL-SUPPORT.md) for the separate Runtime update and device-specific capabilities. The preview is for authorized evaluation, not production deployment.
 
 © 2026 Tozin Sadr Engineering. All rights reserved except as expressly authorized.
 
