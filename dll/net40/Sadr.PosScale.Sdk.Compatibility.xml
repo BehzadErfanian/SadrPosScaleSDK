@@ -1,0 +1,176 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Sadr.PosScale.Sdk.Compatibility</name>
+    </assembly>
+    <members>
+        <member name="T:Sadr.PosScale.Sdk.Compatibility.CommunicationErrorEventArgs">
+            <summary>First communication failure in a monitoring episode.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.CommunicationErrorEventArgs.Error">
+            <summary>Underlying error.</summary>
+        </member>
+        <member name="T:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent">
+            <summary>Nonvisual .NET Framework 4.0-compatible WinForms component.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.#ctor">
+            <summary>Creates the component without performing IPC.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.#ctor(System.ComponentModel.IContainer)">
+            <summary>Registers the component in a designer container.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.MonitorInterval">
+            <summary>Delay between observations in milliseconds (100–1000).</summary>
+        </member>
+        <member name="E:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.ReadingReceived">
+            <summary>Every observation, including invalid samples.</summary>
+        </member>
+        <member name="E:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.WeightSampleReceived">
+            <summary>Every valid observation, including unchanged values.</summary>
+        </member>
+        <member name="E:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.WeightChanged">
+            <summary>First valid value and subsequent numeric changes.</summary>
+        </member>
+        <member name="E:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.StabilityChanged">
+            <summary>Changes in effective stability.</summary>
+        </member>
+        <member name="E:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.ConnectionChanged">
+            <summary>Changes in board connection.</summary>
+        </member>
+        <member name="E:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.CommunicationError">
+            <summary>First error in each failed communication episode.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.GetWeightAsync(System.Threading.CancellationToken)">
+            <summary>Asynchronously obtains a fresh measurement.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.ZeroAsync(System.Threading.CancellationToken)">
+            <summary>Normal zero.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.TareAsync(System.Threading.CancellationToken)">
+            <summary>Normal tare.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.ClearTareAsync(System.Threading.CancellationToken)">
+            <summary>Clear tare.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.SetManualTareAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>Manual tare in whole grams.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.StartMonitoring">
+            <summary>Start monitoring after showing the UI; captures its synchronization context.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.StopMonitoring">
+            <summary>Stops observing; never stops the shared Runtime.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleComponent.Dispose(System.Boolean)">
+            <summary>Disposes only the client monitor, not Runtime.</summary>
+        </member>
+        <member name="T:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient">
+            <summary>Windows weighing client for .NET Framework 4.0 and modern .NET. No serial access.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.GetWeight">
+            <summary>Reads the latest measured snapshot. Synchronous; use a worker on UI applications.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.Zero">
+            <summary>Requests normal zero. Never automatically retried.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.Tare">
+            <summary>Requests normal tare.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.ClearTare">
+            <summary>Clears the current tare.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.SetManualTare(System.Int32)">
+            <summary>Sets manual tare in whole grams, 1 through 9990.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.GetWeightAsync(System.Threading.CancellationToken)">
+            <summary>Reads without blocking a UI thread. Uses Task-compatible .NET 4.0 APIs.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.ZeroAsync(System.Threading.CancellationToken)">
+            <summary>Asynchronous normal zero.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.TareAsync(System.Threading.CancellationToken)">
+            <summary>Asynchronous normal tare.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.ClearTareAsync(System.Threading.CancellationToken)">
+            <summary>Asynchronous clear tare.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.SetManualTareAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>Asynchronous manual tare (1–9990 whole grams).</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkClient.ConnectPipe(System.Diagnostics.Stopwatch,System.Int32,System.Threading.CancellationToken)">
+            <summary>Open only the public pipe with the exact rights permitted by Runtime's ACL.</summary>
+        </member>
+        <member name="T:Sadr.PosScale.Sdk.Compatibility.ReadingStatus">
+            <summary>Classification of the current measured snapshot.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.ReadingStatus.Unknown">
+            <summary>No current sample.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.ReadingStatus.Valid">
+            <summary>Valid measured value.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.ReadingStatus.Disconnected">
+            <summary>Board unavailable.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.ReadingStatus.Stale">
+            <summary>No fresh sample.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.ReadingStatus.OutOfRange">
+            <summary>Measurement outside range.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.ReadingStatus.ServiceMode">
+            <summary>Ordinary weighing unavailable.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.ReadingStatus.Invalid">
+            <summary>Invalid sample.</summary>
+        </member>
+        <member name="T:Sadr.PosScale.Sdk.Compatibility.StabilityStatus">
+            <summary>Software-estimated stability, not a hardware certification.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.StabilityStatus.Unknown">
+            <summary>No usable observation.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.StabilityStatus.Unstable">
+            <summary>Not settled.</summary>
+        </member>
+        <member name="F:Sadr.PosScale.Sdk.Compatibility.StabilityStatus.Stable">
+            <summary>Software stability criterion met.</summary>
+        </member>
+        <member name="T:Sadr.PosScale.Sdk.Compatibility.ScaleReading">
+            <summary>Immutable measured snapshot. Invalid samples never retain weight.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.ScaleReading.Status">
+            <summary>Classification of current sample.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.ScaleReading.IsConnected">
+            <summary>Board connection state.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.ScaleReading.Kilograms">
+            <summary>Measured kilograms or null.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.ScaleReading.Stability">
+            <summary>Effective stability.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.ScaleReading.SampledAtUtc">
+            <summary>Timestamp reported by Runtime.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.ScaleReading.IsValid">
+            <summary>Connected and usable measurement.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.ScaleReading.IsStable">
+            <summary>Valid and software-estimated stable.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.ScaleReading.IsFresh">
+            <summary>Check freshness again at point of use; never use cached stale weight.</summary>
+        </member>
+        <member name="T:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkException">
+            <summary>Machine-readable communication or Runtime rejection error.</summary>
+        </member>
+        <member name="M:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkException.#ctor(System.String,System.String)">
+            <summary>Creates an SDK error.</summary>
+        </member>
+        <member name="P:Sadr.PosScale.Sdk.Compatibility.PosScaleSdkException.ErrorCode">
+            <summary>Stable error identifier.</summary>
+        </member>
+    </members>
+</doc>
