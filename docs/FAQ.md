@@ -20,7 +20,7 @@ For Framework use dll/net40/Sadr.PosScale.Sdk.Compatibility.dll via Choose Items
 
 ### 5. Why is the package missing from NuGet.org?
 
-Version 0.1.5 is a local package in the ZIP. Add nuget/ as a source; NuGet.org provides Microsoft dependencies.
+Version 0.1.5 is a local package in the repository; see [SDK files](SDK-FILES.md). Add nuget/ as a source; NuGet.org provides Microsoft dependencies.
 
 ### 6. What about WPF, console or non-UI apps?
 
