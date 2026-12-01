@@ -1,5 +1,7 @@
 # Web and JavaScript integration — 0.1.5
 
+> With Runtime 0.2.9, HTTP settings and API token are on the Web tab. See [installation](INSTALL.md) and [model capabilities](MODEL-SUPPORT.md). Unsupported commands return HTTP 501 / operation_not_supported; the old web client may report outcomeUnknown. Never retry automatically. Screenshots are historical 0.1.5.
+
 [فارسی](WEB.fa.md) · [Installation](INSTALL.md) · [HTTP API reference](HTTP-API.md)
 
 Runtime runs on the Windows PC physically connected to the scale. JavaScript in the user's browser reaches that PC's local API. The localhost of a remote server is not the customer's scale PC.
@@ -19,7 +21,7 @@ Choose Open web UI from the tray or open http://127.0.0.1:18765/ (configured por
 
 ## 2. Test your independent HTTPS application
 
-Register the exact HTTPS origin in Service settings, one per line, for example https://pos.example.com:8443. No path, trailing slash or wildcard. Saving restarts an active service. Serve the extracted package root (or preserve the folder hierarchy) from a trusted HTTPS server and open samples/Sadr.PosScale.Web.Sample/index.html. Include assets/brand/SadrLogo.png. Do not use file://. Test browser local-network permissions and CORS in the target environment; do not disable browser security.
+Register the exact HTTPS origin in Service settings, one per line, for example https://pos.example.com:8443. No path, trailing slash or wildcard. Saving restarts an active service. Serve the repository root (or preserve the folder hierarchy) from a trusted HTTPS server and open samples/Sadr.PosScale.Web.Sample/index.html. Include assets/brand/SadrLogo.png. Do not use file://. Test browser local-network permissions and CORS in the target environment; do not disable browser security.
 
 ![HTTP port, allowed HTTPS origins and Copy API token in settings](images/v0.1.5/06-runtime-settings.png)
 
