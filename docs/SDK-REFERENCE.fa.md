@@ -1,5 +1,7 @@
 # مرجع فنی SDK — نسخه 0.1.5
 
+> برای Runtime چندمدلی 0.2.9، قابلیت فرمان‌ها و منبع پایداری به مدل بستگی دارد؛ [جدول مدل‌ها](MODEL-SUPPORT.md). قرارداد SDK 0.1.5 ثابت است؛ فرمان ناموجود operation_not_supported برمی‌گرداند.
+
 [English reference](SDK-REFERENCE.md) · [راهنمای C#](CSHARP.fa.md)
 
 Assembly: Sadr.PosScale.Sdk.Compatibility.dll — namespace: Sadr.PosScale.Sdk.Compatibility.
@@ -38,7 +40,7 @@ CancellationToken اختیاری است. موفقیت Task فرمان یعنی A
 | Status | ReadingStatus | طبقه‌بندی وضعیت |
 | IsConnected | bool | اتصال برد، نه تضمین اعتبار |
 | Kilograms | decimal? | وزن کیلوگرم یا null |
-| Stability | StabilityStatus | پایداری تخمینی |
+| Stability | StabilityStatus | پایداری مؤثر (منبع تنظیم‌شده Runtime) |
 | SampledAtUtc | DateTimeOffset? | زمان نمونه Runtime |
 | IsValid | bool | متصل، وزن و زمان معتبر |
 | IsStable | bool | معتبر و پایدار؛ freshness جداست |
