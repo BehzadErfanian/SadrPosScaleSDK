@@ -1,5 +1,7 @@
 # C# and Visual Studio integration — SDK 0.1.5
 
+> [Install Runtime 0.2.9](INSTALL.md) · [Frozen SDK files](SDK-FILES.md). Commands depend on the active model; see [model support](MODEL-SUPPORT.md) and handle operation_not_supported.
+
 [فارسی](CSHARP.fa.md) · [Installation](INSTALL.md) · [SDK reference](SDK-REFERENCE.md)
 
 Use namespace `Sadr.PosScale.Sdk.Compatibility`. Install and configure the Runtime first. Your application does not open COM or require its baud rate, IP address or HTTP token.
@@ -102,11 +104,11 @@ Use a shared busy gate across all command buttons in a real UI and disable them 
 
 ## 4. C# 4 / stock Framework 4.0
 
-Use Task continuations on the captured UI scheduler, not async/await or blocking Wait/Result on the UI thread. The complete classic-sample/MainForm.cs implements the busy gate, command completion, fault observation and form closing. Open classic-sample/Sadr.PosScale.Compatibility.Sample.csproj; retarget to an installed supported full Framework if necessary. The sample is the preferred complete implementation.
+Use Task continuations on the captured UI scheduler, not async/await or blocking Wait/Result on the UI thread. The complete samples/Sadr.PosScale.CSharp.Sample/MainForm.cs implements the busy gate, command completion, fault observation and form closing. Open samples/Sadr.PosScale.CSharp.Sample/Sadr.PosScale.Compatibility.Sample.csproj; retarget to an installed supported full Framework if necessary. The sample is the preferred complete implementation.
 
 ## 5. Modern .NET NuGet
 
-Tools → NuGet Package Manager → Package Manager Settings → Package Sources. Add the extracted nuget/ directory as SADR Local. Keep NuGet.org available for Microsoft dependencies. In Manage NuGet Packages install Sadr.PosScale.Sdk.Compatibility version 0.1.5 from SADR Local. Use a Windows target (e.g. net10.0-windows); do not search for a public package on NuGet.org. IDE discovery of modern nonvisual components varies: installation alone does not guarantee Toolbox insertion. Use PosScaleSdkClient if discovery is unavailable and report your exact IDE/target.
+Tools → NuGet Package Manager → Package Manager Settings → Package Sources. Add the repository's nuget/ directory as SADR Local. Keep NuGet.org available for Microsoft dependencies. In Manage NuGet Packages install Sadr.PosScale.Sdk.Compatibility version 0.1.5 from SADR Local. Use a Windows target (e.g. net10.0-windows); do not search for a public package on NuGet.org. IDE discovery of modern nonvisual components varies: installation alone does not guarantee Toolbox insertion. Use PosScaleSdkClient if discovery is unavailable and report your exact IDE/target.
 
 ## 6. Verify integration
 
