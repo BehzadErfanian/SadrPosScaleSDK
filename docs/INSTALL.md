@@ -1,5 +1,7 @@
 # Installation and configuration — SDK 0.1.5
 
+> For the multi-model Runtime 0.2.9, see [model selection and settings](MODEL-SUPPORT.md) and obtain the newer Developer MSI from Releases when available. This guide illustrates the historical 0.1.5 installer.
+
 [فارسی](INSTALL.fa.md) · [Download and SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview) · [Illustrated walkthrough](VISUAL-GUIDE.md)
 
 This Developer Preview is intended for authorized evaluation on an isolated workstation. The installer is unsigned and its agreement text area is blank in this version. Read and accept separately approved evaluation terms before installation. Do not bypass organizational security controls.
