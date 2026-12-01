@@ -11,11 +11,22 @@ The original SDK client is frozen at 0.1.5. New scale models and improvements ar
 | `nuget/Sadr.PosScale.Sdk.Compatibility.0.1.5.nupkg` | پکیج محلی .NET 5+ Windows و Framework |
 | `SDK-0.1.5-SHA256SUMS.txt` | هش SHA256 سه فایل ثابت |
 
-اگر هنوز این فایل‌ها در ریپو موجود نیستند، از ZIP اصلی دریافت کنید. پس از انتقال، کل ریپو را Clone یا Download ZIP کنید؛ برای نصب ترازو، آخرین Developer MSI را جداگانه از [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases) بگیرید. ZIP تاریخی شامل نصاب قدیمی است.
+فایل‌ها در ریپو ثبت و هش هر سه از GitHub تأیید شده‌اند. لینک‌های زیر به نسخه ثابت و بررسی‌شده اشاره می‌کنند:
 
-سورس نمونه‌ها در [samples](../samples/README.md)، راهنماها در docs و لوگوها در assets/brand از قبل موجودند. نمونه C# پس از انتقال DLL و XML از مسیر مشترک dll/net40 استفاده می‌کند. برای NuGet پوشه nuget را به‌عنوان Package Source محلی معرفی کنید. نسخه 0.1.5 را تغییر ندهید. نصب و تنظیم Runtime برای تست واقعی لازم است.
+| فایل / File | دانلود / Download |
+|---|---|
+| .NET Framework 4.x DLL | [DLL](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/dll/net40/Sadr.PosScale.Sdk.Compatibility.dll) |
+| IntelliSense XML | [XML](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/dll/net40/Sadr.PosScale.Sdk.Compatibility.xml) |
+| Multi-target NuGet 0.1.5 | [NuGet](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/nuget/Sadr.PosScale.Sdk.Compatibility.0.1.5.nupkg) |
+| SHA256 | [Checksums](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/SDK-0.1.5-SHA256SUMS.txt) |
 
-## Maintainer: one-time import from the released ZIP
+کل ریپو را Clone یا [Download ZIP](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) کنید؛ برای نصب ترازو، آخرین Developer MSI را جداگانه از [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases) بگیرید. ZIP تاریخی شامل نصاب قدیمی است.
+
+سورس نمونه‌ها در [samples](../samples/README.md)، راهنماها در docs و لوگوها در assets/brand از قبل موجودند. نمونه C# از مسیر مشترک dll/net40 استفاده می‌کند. برای NuGet پوشه nuget را به‌عنوان Package Source محلی معرفی کنید. نسخه 0.1.5 را تغییر ندهید. نصب و تنظیم Runtime برای تست واقعی لازم است.
+
+## Maintainer: completed one-time import from the released ZIP
+
+The import was completed at commit 9d1defd; all three remote file SHA256 values match the imported manifest. The commands below are retained for reproducibility only; developers do not need to run them.
 
 Run from the public repository's working copy, with Git and Windows PowerShell. If the original ZIP already exists locally, pass its path using `-ZipPath`; otherwise the script downloads the pinned original release. The script compares its SHA256 with the digest recorded by GitHub and each member against the original SHA256SUMS.txt. It imports exactly the three SDK files and a filtered checksum manifest. It refuses to overwrite different files and never extracts the old installer, internal tools, or stale documents.
 
