@@ -1,4 +1,6 @@
-# Developer FAQ — 0.1.5
+# Developer FAQ — Runtime 0.2.9 / SDK 0.1.5
+
+> [Install or upgrade Runtime 0.2.9](INSTALL.md) · [Frozen SDK 0.1.5](SDK-FILES.md) · [Model capabilities](MODEL-SUPPORT.md). Upgrade Runtime only for new models. Missing controls on Vista B/LSG are expected.
 
 [فارسی](FAQ.fa.md) · [Installation](INSTALL.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
