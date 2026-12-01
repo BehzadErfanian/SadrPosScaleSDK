@@ -20,7 +20,7 @@ The original SDK client is frozen at 0.1.5. New scale models and improvements ar
 | Multi-target NuGet 0.1.5 | [NuGet](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/nuget/Sadr.PosScale.Sdk.Compatibility.0.1.5.nupkg) |
 | SHA256 | [Checksums](https://raw.githubusercontent.com/BehzadErfanian/SadrPosScaleSDK/9d1defdda2e3e77791a3c10eeb2ea73d1c4fe93f/SDK-0.1.5-SHA256SUMS.txt) |
 
-کل ریپو را Clone یا [Download ZIP](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) کنید؛ برای نصب ترازو، آخرین Developer MSI را جداگانه از [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases) بگیرید. ZIP تاریخی شامل نصاب قدیمی است.
+کل ریپو را Clone یا [Download ZIP](https://github.com/BehzadErfanian/SadrPosScaleSDK/archive/refs/heads/main.zip) کنید؛ برای نصب ترازو، [Developer MSI نسخه 0.2.9](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi) و [SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi.sha256.txt) را جداگانه دریافت کنید. ZIP تاریخی شامل نصاب قدیمی است.
 
 سورس نمونه‌ها در [samples](../samples/README.md)، راهنماها در docs و لوگوها در assets/brand از قبل موجودند. نمونه C# از مسیر مشترک dll/net40 استفاده می‌کند. برای NuGet پوشه nuget را به‌عنوان Package Source محلی معرفی کنید. نسخه 0.1.5 را تغییر ندهید. نصب و تنظیم Runtime برای تست واقعی لازم است.
 
