@@ -1,5 +1,7 @@
 # Troubleshooting and integration acceptance — 0.1.5
 
+> For multi-model Runtime 0.2.9, verify model, COM and baud first. Missing controls on LSG/Vista B are expected. See [model capabilities and limitations](MODEL-SUPPORT.md).
+
 [فارسی](TROUBLESHOOTING.fa.md) · [FAQ](FAQ.md)
 
 Diagnose in order: scale/cable and COM → Windows Runtime → Floating Display → supplied sample or built-in web UI → your application. Do not modify integration code before the earlier layers work.
