@@ -1,0 +1,5 @@
+# Preserve byte-for-byte identity of the released SDK and its checksums.
+/dll/net40/Sadr.PosScale.Sdk.Compatibility.dll -text
+/dll/net40/Sadr.PosScale.Sdk.Compatibility.xml -text
+/nuget/Sadr.PosScale.Sdk.Compatibility.0.1.5.nupkg -text
+/SDK-0.1.5-SHA256SUMS.txt -text
