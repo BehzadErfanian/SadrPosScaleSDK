@@ -1,6 +1,6 @@
-# SADR POS Scale SDK 0.1.5 — illustrated walkthrough
+# SADR POS Scale SDK 0.1.5 — historical illustrated walkthrough
 
-Actual screenshots from the tested Windows developer preview. [Download](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview) · [English quickstart](QUICKSTART.md) · [Persian installation guide](INSTALL.fa.md).
+Actual historical screenshots from the tested Windows developer preview 0.1.5. The 0.2.9 installer and settings layout differ; follow the [current installation guide](INSTALL.md) and [model support](MODEL-SUPPORT.md). The Visual Studio component itself remains SDK 0.1.5. [Download](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview) · [English quickstart](QUICKSTART.md) · [Persian installation guide](INSTALL.fa.md).
 
 [Full English installation](INSTALL.md) · [C#](CSHARP.md) · [Web](WEB.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
