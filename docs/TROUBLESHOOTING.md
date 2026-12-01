@@ -1,4 +1,4 @@
-# Troubleshooting and integration acceptance — 0.1.5
+# Troubleshooting and integration acceptance — Runtime 0.2.9 / SDK 0.1.5
 
 > For multi-model Runtime 0.2.9, verify model, COM and baud first. Missing controls on LSG/Vista B are expected. See [model capabilities and limitations](MODEL-SUPPORT.md).
 
@@ -8,16 +8,20 @@ Diagnose in order: scale/cable and COM → Windows Runtime → Floating Display 
 
 | Symptom | Check / action |
 |---|---|
-| Installer fails | Extract ZIP, verify SHA256, Windows x64, installation permission, previous edition; unsigned evaluation package. Do not bypass security policy. |
+| Installer fails | Verify MSI SHA256 and follow installation guide, Windows x64, installation permission, previous edition; unsigned evaluation package. Do not bypass security policy. |
 | Service missing | Check Developer installation and SadrPosScaleRuntime. |
 | Service stopped | Authorized Service settings → Start; investigate logs. |
 | COM missing | Device Manager, adapter driver, cable, Refresh ports. |
 | COM busy | Close other serial applications; only Runtime owns COM. |
 | Display shows dashes | Check selected COM, board connection, service; ask authorized staff to investigate maintenance state. |
+| Incorrect model or baud | Verify actual model, COM and baud in the Scale tab; save and check connection. |
+| LSG stability differs from scale | Choose hardware source for board-reported stability; software mode uses the Runtime detector. |
+| Vista 70/Plus negative sign missing | Known firmware limitation; do not infer sign from the reported magnitude. |
+| Customer display missing | Check Windows Extend mode, enable the customer display, select a non-primary monitor and placement. Reselect if its identity changed. |
 | Weight unstable | Check load movement/vibration; wait for stability, do not modify the measurement. |
 | SDK sample works, your app fails | Verify assembly, namespace, Windows target, event handler and StartMonitoring on Shown/UI thread. |
 | Toolbox item missing | Framework WinForms Designer, .NET Framework Components, Browse net40 DLL, installed full Framework targeting tools. Modern Designer behavior may differ. |
-| NuGet restore fails | Extracted nuget folder, package version 0.1.5, NuGet.org Microsoft dependencies, Windows target. |
+| NuGet restore fails | Repository nuget folder, package version 0.1.5, NuGet.org Microsoft dependencies, Windows target. |
 | WeightChanged does not repeat at constant weight | Expected: use ReadingReceived or WeightSampleReceived. |
 | Old weight remains on disconnect | Clear invalid data and periodically recheck IsFresh with UI timer. |
 | UI freezes | Remove blocking Wait/Result and expensive event work. |
