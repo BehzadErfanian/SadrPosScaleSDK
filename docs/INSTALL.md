@@ -1,101 +1,89 @@
-# Installation and configuration — SDK 0.1.5
+# Installation and configuration — Developer Runtime 0.2.9 / SDK 0.1.5
 
-> For the multi-model Runtime 0.2.9, see [model selection and settings](MODEL-SUPPORT.md) and obtain the newer Developer MSI from Releases when available. This guide illustrates the historical 0.1.5 installer.
+[فارسی](INSTALL.fa.md) · [Developer MSI](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi) · [SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi.sha256.txt) · [Release](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.2.9-runtime-preview) · [SDK files](SDK-FILES.md)
 
-[فارسی](INSTALL.fa.md) · [Download and SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview) · [Illustrated walkthrough](VISUAL-GUIDE.md)
+Runtime 0.2.9 was published on December 1, 2026. The original SDK 0.1.5 DLL/XML and NuGet remain unchanged. The Windows x64 Runtime is distributed separately; the repository ZIP does not contain an installer. This unsigned Developer Preview is for authorized technical evaluation on an isolated test system, not production deployment. Approved evaluation terms and written acceptance are required. See [evaluation terms](EVALUATION.md).
 
-This Developer Preview is intended for authorized evaluation on an isolated workstation. The installer is unsigned and its agreement text area is blank in this version. Read and accept separately approved evaluation terms before installation. Do not bypass organizational security controls.
+## 1. Download and verify
 
-## 1. Package contents
-
-Extract the entire ZIP before use.
-
-| Folder/file | Purpose |
+| File | Purpose |
 |---|---|
-| installer/ | Windows x64 Developer MSI, Runtime service and Floating Display |
-| dll/net40/ | Framework compatibility DLL and XML IntelliSense documentation |
-| nuget/ | Sadr.PosScale.Sdk.Compatibility.0.1.5.nupkg |
-| classic-sample/ | Complete WinForms Designer project, DLL and brand assets |
-| samples/Sadr.PosScale.Web.Sample/ | Independent HTML/JavaScript example and mock tests |
-| assets/brand/ | Official logo and icon |
-| docs/ | Quickstarts and draft evaluation terms |
-| SHA256SUMS.txt | SHA256 checksums of files inside the package |
+| [Developer MSI](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi) | Windows Service, Floating Display and settings |
+| [SHA256 sidecar](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi.sha256.txt) | Installer checksum |
+| [Frozen SDK 0.1.5](SDK-FILES.md) | Framework DLL/XML and multi-target NuGet |
+| [Samples](../samples/README.md) | C#, VB.NET, JavaScript and experimental Delphi |
 
-Verify the ZIP against the published sidecar:
+Save both release files in the same download directory. In PowerShell:
 
 ```powershell
-Get-FileHash ".\SADR-POS-Scale-SDK-0.1.5-Partner-Preview.zip" -Algorithm SHA256
+Get-FileHash ".\SADR-PosScale-Developer-0.2.9-x64.msi" -Algorithm SHA256
 ```
 
-If the hashes differ, do not install.
+GitHub-reported installer SHA256: `F42A125EDD8E24DCF0F2C789580425B7F6EB8C7D4DFCFE649B4084C43A9BAC44`.
 
-## 2. Install
+Compare with the published value and checksum sidecar; do not install if they differ. A matching hash does not replace code signing or approved evaluation terms.
 
-Use supported Windows x64, a genuine SADR scale, the appropriate serial cable/adapter and installed adapter driver. Confirm COM in Device Manager. The self-contained Runtime uses .NET 10; the net40 client does not require the .NET 10 SDK at runtime. A clean-machine installation remains a separate production acceptance check. Administrator permission is required for installation and service settings.
+## 2. Install or upgrade
 
-If an earlier edition is present, coordinate downtime, close the display and back up settings. Manager and Developer editions cannot coexist. Run the MSI in installer/. Verify its origin before accepting UAC. Follow the separately agreed evaluation terms.
-
-![Known blank license-text area in the preview installer](images/v0.1.5/01-installer-license.png)
-
-*Known blank license-text area in the preview installer.*
-
-![Acceptance checkbox and Install button; not a substitute for readable agreed terms](images/v0.1.5/02-installer-acceptance.png)
-
-*Acceptance checkbox and Install button; not a substitute for readable agreed terms.*
-
-![Installation progress](images/v0.1.5/03-installer-progress.png)
-
-*Installation progress.*
-
-![Runtime starts automatically; the display starts at next Windows sign-in](images/v0.1.5/04-installer-finish.png)
-
-*Runtime starts automatically; the display starts at next Windows sign-in.*
-
-
-## 3. Configure the actual COM port
-
-1. Open the SADR tray icon menu and choose Service settings (تنظیمات سرویس).
-2. Check service status, refresh the COM list if necessary and choose the real scale port. COM5 is only an example. Close other applications that own the port.
-3. Save settings. An active service restarts; do this only during authorized downtime.
-4. Choose Show scale (نمایش ترازو) or start the desktop shortcut. Apply an appropriate test load and check changing weight, connection and stability. Test the three ordinary display commands on authorized lab hardware.
-
-![Tray menu with Show, Hide, Service settings, Open web UI and Exit Display](images/v0.1.5/05-tray-menu.png)
-
-*Tray menu with Show, Hide, Service settings, Open web UI and Exit Display.*
-
-![Runtime settings: COM port, HTTP port, authorized HTTPS origins and Copy API token](images/v0.1.5/06-runtime-settings.png)
-
-*Runtime settings: COM port, HTTP port, authorized HTTPS origins and Copy API token.*
-
-![Valid 0.505 kg, connected and stable](images/v0.1.5/07-floating-display.png)
-
-*Valid 0.505 kg, connected and stable.*
-
-
-Before troubleshooting your code, establish that the Floating Display receives valid weight.
+1. Use supported Windows x64 and the correct serial adapter driver; check Device Manager. The Runtime is self-contained .NET 10; a Framework client does not need .NET 10 merely to run. Clean-machine acceptance is separate.
+2. Stop sales and weight-consuming applications, securely back up necessary settings, exit Floating Display from the tray and verify ordinary weighing at the device. If the device is in service mode or recovery is blocked, contact SADR support; never remove protection markers manually. Manager and Developer editions cannot coexist.
+3. Run the downloaded MSI, accept UAC only after verifying the source, and read the Welcome, License and Ready to Install pages. Do not continue if the agreement is unreadable or unapproved. Do not disable Windows security settings.
+4. After installation, verify the service is Running and open the display from its shortcut or tray. Check tray startup after the next Windows sign-in.
+5. When upgrading 0.1.5, leave the existing SDK DLL/NuGet and consuming application unchanged. Verify model, COM, baud, web settings and display preferences after upgrade. Settings retention is intended but must be checked on the target machine.
 
 ```powershell
 Get-Service -Name SadrPosScaleRuntime
 ```
 
-Expected state: Running. Closing the display or an SDK client does not stop the shared service.
+## 3. Scale and service settings
 
-![Windows service properties: Running and Automatic startup](images/v0.1.5/08-windows-service.png)
+Open SADR Service settings (تنظیمات سرویس) from the tray menu. Administrative permission is required for settings changes. Version 0.2.9 has four tabs:
 
-*Windows service properties: Running and Automatic startup.*
+| Tab | Controls |
+|---|---|
+| Service (سرویس) | Status, start, stop, restart, refresh |
+| Scale (ترازو) | Model, COM, baud rate, Stable source |
+| Web (رابط وب) | Local HTTP port, allowed origins, copy API token |
+| Display (نمایشگر) | Cashier size and customer display |
 
+Select the actual model on the Scale tab. See [model capabilities and limitations](MODEL-SUPPORT.md).
 
-## 4. Configure HTTP only for web/API integration
+| Settings model | Allowed baud (bps) |
+|---|---|
+| SADR POS Scale | Fixed 9600 |
+| T-PLUS - Vista PL (510) | 2400, 9600, 19200, 38400, 115200 |
+| Vista B (104) | 2400, 9600, 19200, 38400, 115200 |
+| LSG | 300, 600, 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200 |
 
-Default local HTTP port: 18765; the settings UI permits 1024–65535. For an independent browser application, enter the exact HTTPS origin, one per line (scheme, host and optional non-default port; no path, wildcard or trailing slash). Save, which restarts an active service.
+Default baud is 9600. Select the real COM number from Device Manager; COM5 is only an example. Refresh the list if needed; close any other program using COM. For LSG, hardware stability is the default and software can be selected. All other models use software stability; the selector is disabled. Save Settings (ذخیره تنظیمات) on Scale or Web restarts an active service; a stopped service remains stopped. Model changes are blocked while a maintenance protection state is retained.
 
-Use Copy API token with administrator permission. The per-installation token contains 64 hexadecimal characters. Never publish it, put it in source/URLs/logs or persist it in browser storage. C# SDK users do not need this HTTP credential.
+Verify valid zero, positive weight, changing load and stability on Floating Display. Follow model-specific limitations for negative weight and commands; LSG/Vista B are receive-only. Legacy Vista 70/Vista Plus do not reliably transmit negative sign. Test disconnect/reconnect on authorized lab hardware. Do not troubleshoot SDK code until Floating Display receives valid weight.
 
-Choose Open web UI (باز کردن رابط وب) from the tray or open http://127.0.0.1:18765/ at the configured port. Enter the token and verify weight. This built-in UI is separate from the independent HTTPS sample.
+## 4. Cashier and customer displays
+
+On the Display tab choose small (250 × 132), medium (300 × 160) or large (360 × 196); dimensions are DIPs, affected by Windows DPI. Small is the default. Only supported commands appear for the active model.
+
+Enable Windows extended desktop (Extend), check Show weight on customer monitor (نمایش وزن در مانیتور مشتری), select the second monitor and choose horizontal and vertical placement (nine combinations). The customer window displays weight only. If that monitor is disconnected, the window does not move to the primary monitor. Reselect the monitor if its Windows identity changes. Saving the Display tab does not restart Runtime.
+
+Hiding or closing Floating Display is different from stopping the shared service; SDK/API consumers may continue using it.
+
+## 5. Local web/API configuration
+
+On the Web tab, set the local HTTP port (default 18765, allowed 1024–65535) and exact authorized HTTPS origins, one per line, without path, wildcard or trailing slash. Use Copy API token with administrator permission. The token is 64 hexadecimal characters; never publish it, put it in source/URLs/logs/tickets or persistent browser storage. DLL clients do not need the HTTP credential.
+
+Open the built-in web UI from the tray or http://127.0.0.1:18765/ at the configured port. Enter the token and verify weight. The API is local only; never expose it to the Internet.
+
+## 6. Historical 0.1.5 screenshots
+
+The [illustrated 0.1.5 walkthrough](VISUAL-GUIDE.md) preserves actual older screenshots. Installer and settings layouts changed in 0.2.9; current screenshots have not yet been captured. The blank license area in old images is not a screenshot of the new installer.
+
+![0.1.5 tray menu](images/v0.1.5/05-tray-menu.png)
+
+![0.1.5 Floating Display](images/v0.1.5/07-floating-display.png)
 
 ## Next
 
-[C# integration](CSHARP.md) · [SDK reference](SDK-REFERENCE.md) · [Web guide](WEB.md) · [Troubleshooting](TROUBLESHOOTING.md) · [FAQ](FAQ.md)
+[Quickstart](QUICKSTART.md) · [C#](CSHARP.md) · [VB.NET](VB.NET.md) · [SDK reference](SDK-REFERENCE.md) · [Web](WEB.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
 ---
 Tozin Sadr Engineering | شرکت مهندسی توزین صدر — 021-91090644 — [sadrgroup.ir](https://sadrgroup.ir)
