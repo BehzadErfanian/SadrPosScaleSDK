@@ -14,7 +14,7 @@ $paths = @(
 $manifestName = 'SDK-0.1.5-SHA256SUMS.txt'
 $stage = Join-Path ([IO.Path]::GetTempPath()) ('sadr-public-sdk-' + [guid]::NewGuid().ToString('N'))
 $archive = $null
-function Get-ExactEntry( $Zip, [string]$Name) {
+function Get-ExactEntry($Zip, [string]$Name) {
     $matches = @($Zip.Entries | Where-Object { $_.FullName.Replace('\','/') -ceq $Name })
     if ($matches.Count -ne 1 -or !$matches[0].Name) { throw "Missing or duplicate ZIP entry: $Name" }
     return $matches[0]
@@ -34,15 +34,15 @@ try {
     Add-Type -AssemblyName System.IO.Compression.FileSystem
     $archive = [IO.Compression.ZipFile]::OpenRead($ZipPath)
     $entry = Get-ExactEntry $archive 'SHA256SUMS.txt'
-    $reader = New-Object IO.StreamReader($entry.Open())
+    $reader = [IO.StreamReader]::new($entry.Open())
     try { $originalManifest = $reader.ReadToEnd() } finally { $reader.Dispose() }
     $hashes = [ordered]@{}
     foreach ($rel in $paths) {
-        $matches = @($originalManifest -split '\r?\n' | Where-Object {
+        $hashEntries = @($originalManifest -split '\r?\n' | Where-Object {
             $_ -cmatch ('^[A-Fa-f0-9]{64}\s+' + [regex]::Escape($rel) + '$')
         })
-        if ($matches.Count -ne 1) { throw "Missing or duplicate SHA256 entry: $rel" }
-        $expected = $matches[0].Substring(0,64).ToUpperInvariant()
+        if ($hashEntries.Count -ne 1) { throw "Missing or duplicate SHA256 entry: $rel" }
+        $expected = $hashEntries[0].Substring(0,64).ToUpperInvariant()
         $source = Get-ExactEntry $archive $rel
         if ($source.Length -le 0 -or $source.Length -gt 10485760) { throw "Unexpected SDK file size: $rel" }
         $temp = Join-Path $stage $rel
