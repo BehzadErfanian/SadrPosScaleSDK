@@ -1,6 +1,6 @@
 # Integration samples / نمونه‌های اتصال — 0.1.5
 
-Download the authorized [Developer Preview ZIP](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview) for the matching Runtime, DLL/XML and NuGet. The sources below are grouped here for convenient access; no installer or SDK binaries are duplicated in this repository.
+Use the [SDK file guide](../docs/SDK-FILES.md) for the unchanged 0.1.5 DLL/XML and NuGet, and [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases) for the authorized Developer Runtime. The source samples and brand assets are already included. The original preview ZIP remains a fallback.
 
 | Language | Project | Guide | Status |
 |---|---|---|---|
@@ -9,6 +9,6 @@ Download the authorized [Developer Preview ZIP](https://github.com/BehzadErfania
 | Delphi | [VCL](Sadr.PosScale.Delphi.Sample/README.md) | [FA](../docs/DELPHI.fa.md) / [EN](../docs/DELPHI.md) | Experimental; not compiled/tested |
 | JavaScript | [Web sample](Sadr.PosScale.Web.Sample/README.md) | [FA](../docs/WEB.fa.md) / [EN](../docs/WEB.md) | Mock contract tests passed; browser/hardware checks separate |
 
-تمام نمونه‌ها از همین پوشه در دسترس هستند. بسته ZIP منتشرشده بدون تغییر باقی مانده و فایل‌های اجرایی و DLL/NuGet از Release دریافت می‌شوند. وضعیت آزمایشی دلفی تغییر نکرده است.
+تمام نمونه‌ها از همین پوشه در دسترس هستند. بسته ZIP تاریخی بدون تغییر باقی می‌ماند. DLL و NuGet ثابت طبق راهنمای فایل‌های SDK ارائه می‌شوند؛ نصاب Developer جداگانه در Releases است. وضعیت آزمایشی دلفی تغییر نکرده است.
 
 [Documentation validation](../docs/DOCS-VALIDATION.md)
