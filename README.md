@@ -16,7 +16,13 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 
 برای ترازوهای T-PLUS، Vista PL، Vista B و LSG، Runtime چندمدلی 0.2.9 در نظر گرفته شده است؛ فایل نصب جدید را فقط پس از قرار گرفتن در Releases دریافت کنید. DLL، NuGet و نمونه‌های SDK همان 0.1.5 باقی می‌مانند. برای مدل‌های جدید، نصاب قدیمی داخل ZIP را با Developer Runtime جدید اشتباه نگیرید. انتشار این نسخه همچنان برای ارزیابی فنی مجاز است، نه استفاده عملیاتی.
 
-## دریافت SDK توسعه‌دهندگان 0.1.5 (بسته اصلی)
+## دریافت SDK توسعه‌دهندگان 0.1.5
+
+[**راهنمای DLL، NuGet و فایل‌های ثابت SDK**](docs/SDK-FILES.md) · [نمونه‌ها](samples/README.md)
+
+از این پس SDK و Runtime جداگانه ارائه می‌شوند. فایل‌های ثابت SDK از بسته اصلی با کنترل هش به مسیرهای `dll/net40` و `nuget` در ریپو منتقل می‌شوند؛ تا زمان ثبت این فایل‌ها، از ZIP تاریخی زیر استفاده کنید. نسخه‌های جدید Releases فقط نصب‌کننده Developer و SHA256 آن را خواهند داشت.
+
+### بسته تاریخی (بدون تغییر)
 
 [**دانلود بسته کامل SDK و Developer Installer**](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.1.5-preview/SADR-POS-Scale-SDK-0.1.5-Partner-Preview.zip) · [صفحه انتشار و SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview)
 
@@ -54,7 +60,7 @@ SDK ترازوهای فروشگاهی صدر برای اتصال نرم‌افز
 | VB.NET | SDK / WinForms | [فارسی](docs/VB.NET.fa.md) · [English](docs/VB.NET.md) | تست وزن و کلیدها روی net40 و .NET 10 موفق / Functional test passed |
 | Delphi | Local HTTP / VCL | [فارسی](docs/DELPHI.fa.md) · [English](docs/DELPHI.md) | آزمایشی، کامپایل نشده / Experimental, not compiled or tested |
 
-Source-only samples are available under `samples/`; the original release ZIP remains unchanged. Obtain the authorized Developer Runtime, DLL/NuGet and brand assets from Releases. Delphi feedback is welcome; no Delphi compatibility is certified yet.
+Editable samples and official brand assets are available in the repository. See [SDK files](docs/SDK-FILES.md) for the frozen DLL/XML and NuGet; the original release ZIP remains an unchanged fallback. Obtain the latest authorized Developer Runtime separately from Releases. Delphi feedback is welcome; no Delphi compatibility is certified yet.
 
 ## معماری
 
