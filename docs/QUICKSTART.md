@@ -1,13 +1,15 @@
-# SADR POS Scale — Partner developer preview 0.1.5
+# SADR POS Scale — Developer Runtime 0.2.9 / SDK 0.1.5
 
 Tozin Sadr Engineering. Evaluation only, not a production release. The supplied Developer MSI is unsigned. Obtain company approval and accept the separately agreed evaluation terms before installation. Use an isolated test PC and scale. Do not redistribute this package.
 
-See the [illustrated installation and integration walkthrough](VISUAL-GUIDE.md) for actual screenshots.
+See the [historical 0.1.5 visual walkthrough](VISUAL-GUIDE.md) for older screenshots; use the current installation guide for 0.2.9.
 
 [Full installation guide](INSTALL.md) · [C# guide](CSHARP.md) · [FAQ](FAQ.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
 ## 1. Install
-On a supported Windows x64 PC, close any previous SADR UI, check normal weighing and back up settings. Manager and Developer editions cannot coexist. Install the Developer MSI in installer/. Windows Service and Floating Display are included. Select the actual COM port using the application settings, confirm the display and test normal weighing. SDK users do not open COM directly. The installed Runtime uses .NET 10 independently of the consuming application.
+Download [Developer MSI 0.2.9](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi) and its [SHA256](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/download/v0.2.9-runtime-preview/SADR-PosScale-Developer-0.2.9-x64.msi.sha256.txt), then follow [installation and upgrade](INSTALL.md). On upgrade keep SDK 0.1.5 and the consuming application unchanged. Select the actual model, COM, matching baud and (LSG only) stability source in Settings. Confirm the display and test normal weighing. See [model support](MODEL-SUPPORT.md). SDK users do not open COM directly. The installed Runtime uses .NET 10 independently of the consuming application.
+
+Get the unchanged [SDK files and samples](SDK-FILES.md) from the repository.
 
 ## 2. C# integration
 For full .NET Framework 4.x use dll/net40/Sadr.PosScale.Sdk.Compatibility.dll and its XML file. In a WinForms project add a reference, then Toolbox > Add Tab > Choose Items > .NET Framework Components > Browse to the DLL, select PosScaleComponent and drag it onto the form. Open Properties > Events. Wire ReadingReceived, start in Shown and stop in FormClosed. The component is nonvisual. Six events: ReadingReceived, WeightSampleReceived, WeightChanged, ConnectionChanged, StabilityChanged, CommunicationError.
