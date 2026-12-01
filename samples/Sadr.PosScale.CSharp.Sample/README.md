@@ -1,6 +1,6 @@
 # C# WinForms — classic Framework sample (0.1.5)
 
-The same classic project source as the developer ZIP, taken from accepted SDK revision `bd90d2d0d24742b4549afe8a6ea6e8e751028c4b`. Source and official brand assets only; no SDK binaries in this folder. Obtain the authorized [release ZIP](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview), verify its SHA256 and extract it. Create a `lib` folder beside this csproj and copy both files from the ZIP's `dll/net40/`:
+The same classic project source as the developer ZIP, taken from accepted SDK revision `bd90d2d0d24742b4549afe8a6ea6e8e751028c4b`. The project references the shared frozen SDK at `../../dll/net40/` when available. See [SDK files](../../docs/SDK-FILES.md). The original lib-folder instructions below remain a fallback. Obtain the authorized [release ZIP](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases/tag/v0.1.5-preview), verify its SHA256 and extract it. Create a `lib` folder beside this csproj and copy both files from the ZIP's `dll/net40/`:
 
 - Sadr.PosScale.Sdk.Compatibility.dll
 - Sadr.PosScale.Sdk.Compatibility.xml
