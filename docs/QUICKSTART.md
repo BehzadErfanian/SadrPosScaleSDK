@@ -28,7 +28,7 @@ private void Form1_FormClosed(object sender, FormClosedEventArgs e)
 }
 ```
 
-Open classic-sample/Sadr.PosScale.Compatibility.Sample.csproj for the complete Designer-managed example. Use full Framework targeting tools supported by your Visual Studio; retarget the sample if necessary. For modern Windows .NET, use nuget/ as a local package source and install Sadr.PosScale.Sdk.Compatibility 0.1.5, with NuGet.org available for dependencies. net40 and net5.0-windows assets are included; tested live on Framework-targeted and .NET 10 applications, not every intermediate runtime or IDE. Modern Designer discovery must be checked on your IDE.
+Open samples/Sadr.PosScale.CSharp.Sample/Sadr.PosScale.Compatibility.Sample.csproj for the complete Designer-managed example. Use full Framework targeting tools supported by your Visual Studio; retarget the sample if necessary. For modern Windows .NET, use nuget/ as a local package source and install Sadr.PosScale.Sdk.Compatibility 0.1.5, with NuGet.org available for dependencies. net40 and net5.0-windows assets are included; tested live on Framework-targeted and .NET 10 applications, not every intermediate runtime or IDE. Modern Designer discovery must be checked on your IDE.
 
 GetWeightAsync, ZeroAsync, TareAsync, ClearTareAsync, SetManualTareAsync(int grams) are available on the component. Manual tare is an integer from 1 to 9990 grams. Do not block UI with Wait/Result. Use fresh valid stable readings immediately before a sale when required; never treat an invalid reading as zero or retry uncertain commands automatically. Stability is a software estimate in the original Runtime; in the multi-model Runtime it reflects the configured software or LSG hardware source. See [model support](MODEL-SUPPORT.md).
 
@@ -39,7 +39,7 @@ API base: http://127.0.0.1:18765/api/v1/ (configurable port). Authorization: Bea
 
 Display the official SADR name/logo per docs/BRAND-GUIDELINES.md. Personal developer credit is not required in your UI. Contact your SADR technical representative for support. Report error code, SDK/runtime version, target framework and reproduction steps; never share the token. 
 
-The sample files, DLL, installer and logo are distributed in the developer ZIP under [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases), subject to authorization. Paths in this guide are relative to the extracted ZIP; some document names in the ZIP retain their PARTNER- prefix.
+The verified DLL/XML, NuGet, samples and brand assets are in the repository. See [SDK files](SDK-FILES.md). Obtain the Developer Runtime separately from [Releases](https://github.com/BehzadErfanian/SadrPosScaleSDK/releases), subject to authorization. The original ZIP remains historical.
 
 ## Support / خدمات و پشتیبانی
 
